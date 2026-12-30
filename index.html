@@ -3,12 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LIGA ONE Consulting GmbH — Training &amp; Coaching, das wirkt</title>
+<title>LIGA ONE Consulting GmbH — Consulting, Training, Coaching</title>
 <meta name="description" content="LIGA ONE Consulting begleitet Führungskräfte, Teams und Organisationen in Führung, Vertrieb, mentaler Stärke und moderner Zusammenarbeit.">
 <link rel="icon" href="Bilder_website/liga-one-logo-full.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,300&family=Oswald:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link href="assets/fonts/fonts.css" rel="stylesheet">
 <style>
   :root{
     --bg-main:#F7F8FA;
@@ -692,98 +690,89 @@
   .footer-cert{margin:0;width:150px;}
   .footer-cert figcaption{margin-top:6px;font-size:10px;line-height:1.35;color:#FFFFFF;opacity:.9;}
 
-  /* ===== INTRO HERO (neue erste Seite) ===== */
-  .intro-hero{
-    background:#F2F5F7;overflow:hidden;
-  }
-  .intro-hero-img{
-    position:absolute;top:0;right:-5vw;width:auto;max-width:none;height:100%;
-    -webkit-mask-image:linear-gradient(to right,transparent 0,#000 35%);
-            mask-image:linear-gradient(to right,transparent 0,#000 35%);
-  }
-  .intro-hero-inner{position:relative;width:100%;padding-top:20px;padding-bottom:72px;}
-  .intro-hero-text{max-width:760px;}
-  .intro-kicker{
-    margin:0;font-weight:500;font-size:clamp(10px,0.85vw,12px);line-height:1.6;
-    letter-spacing:0.28em;text-transform:uppercase;color:var(--text-primary);
-  }
-  @media(min-width:901px){.intro-kicker{white-space:nowrap;}}
-  @media(max-width:1500px){.intro-kicker{letter-spacing:0.2em;}}
-  .intro-rule{display:block;width:72px;height:2px;margin:14px 0 28px;background:var(--accent-red);}
-  .intro-services{
-    margin:0;font-weight:500;font-size:clamp(16px,1.6vw,24px);
-    letter-spacing:0.22em;text-transform:uppercase;color:var(--text-primary);
-  }
-  .intro-dot{display:inline-block;width:0.3em;height:0.3em;border-radius:50%;background:var(--accent-red);vertical-align:middle;margin:0 0.6em 0 0.4em;}
-  .intro-title{
-    display:flex;flex-direction:column;align-items:flex-start;gap:0.16em;
-    font-size:clamp(40px,4vw,80px);line-height:1.04;letter-spacing:-0.045em;font-weight:800;
-    color:var(--text-primary);
-  }
-  .intro-title .t2{margin-left:1.3em;color:var(--accent-red);}
-  .intro-title .t4{margin-left:2.1em;color:#344456;white-space:nowrap;}
-  .intro-offer{display:flex;flex-direction:column;align-items:flex-start;width:max-content;max-width:100%;margin:34px 0 0;font-size:clamp(40px,4vw,80px);}
-  .intro-offer > *{font-size:initial;}
-  .intro-offer-lead{margin:0 0 10px;font-size:clamp(14px,1.1vw,17px);font-weight:400;color:var(--text-primary);}
-  .intro-cta{gap:18px;padding:15px clamp(24px,3vw,52px);font-size:clamp(16px,1.35vw,22px);font-weight:600;letter-spacing:0;}
-  .intro-cta svg{width:28px;height:28px;transition:transform .18s ease;}
-  .intro-cta:hover svg{transform:translateX(4px);}
-  .intro-perks{
-    display:inline-flex;align-items:center;gap:clamp(8px,1vw,14px);margin:12px 0 0;
-    padding:6px clamp(14px,1.8vw,26px);border-radius:999px;background:rgba(232,226,214,0.55);
-    font-size:clamp(13px,0.95vw,15px);font-weight:500;color:var(--text-primary);
-  }
-  .intro-perks svg{width:20px;height:20px;color:#A98534;}
-  .intro-perks i{font-style:normal;color:#A98534;}
-  .intro-hero-inner{padding-bottom:28px;}
-  .intro-marquee{position:relative;z-index:2;padding-bottom:36px;}
-  @media(max-width:900px){
-    .intro-hero{display:block;min-height:0;}
-    .intro-hero-img{
-      position:relative;width:100%;height:clamp(320px,62vw,520px);object-position:60% 20%;
-      -webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent 100%);
-              mask-image:linear-gradient(to bottom,#000 70%,transparent 100%);
+  /* ===== KOPFZEILE (dunkles Blaugrau, Masse proportional zur Vorlage 1600×900) ===== */
+  header{background:#45525C;}
+  nav.main-nav a:hover{color:#FFFFFF;opacity:0.8;}
+  nav.main-nav a.active{color:#FFFFFF;opacity:1;}
+  nav.main-nav a.active::after,
+  nav.main-nav a[href="#start"].active::after{display:block;left:0;transform:none;width:100%;height:2px;background:#FFFFFF;border-radius:0;}
+  /* Erstgespräch = zweite Aktion: nur Rahmen, damit der rote Workshop-Knopf die Hauptaktion ist */
+  .header-cta{background:transparent;box-shadow:inset 0 0 0 1.5px #FFFFFF;}
+  .header-cta:hover{background:#FFFFFF;color:#45525C;}
+  .mobile-panel a.btn-gold{background:transparent;color:#45525C !important;box-shadow:inset 0 0 0 1.5px #45525C;}
+  .cta-arrow{width:1.25em;height:1.25em;flex:none;}
+  @media(max-width:1079px){nav.main-nav{display:none;}}  /* acht Menüpunkte: auf Tablet und Handy über das ☰-Menü */
+  @media(min-width:1080px){
+    :root{--header-h:clamp(68px,6.25vw,120px);}
+    .nav-row{height:var(--header-h);max-width:none;padding:0 8.4vw;column-gap:0;}
+    .logo-img{width:clamp(82px,7.5vw,144px);max-width:none;max-height:none;}
+    nav.main-nav{padding-left:3.05vw;gap:2.2vw;}
+    nav.main-nav a{font-size:clamp(10.4px,0.965vw,18.6px);letter-spacing:0.018em;line-height:1.2;padding:0.5em 0;}
+    .header-actions{gap:1.15vw;}
+    .header-cta{
+      height:clamp(34px,3.07vw,59px);padding:0 1.6vw;gap:0.9vw;border-radius:5px;
+      font-size:clamp(12px,1.06vw,20px);font-weight:500;letter-spacing:-0.018em;text-transform:none;
     }
-    .intro-hero-inner{padding-top:8px;padding-bottom:64px;}
-    .intro-hero-inner{padding-bottom:40px;}
-    .intro-marquee{position:relative;bottom:auto;padding-bottom:48px;}
-    .intro-kicker{letter-spacing:0.16em;}
-    .intro-services{letter-spacing:0.14em;}
-    .intro-title .t2{margin-left:0.8em;}
-    .intro-title .t4{margin-left:1.4em;white-space:normal;}
-    .intro-offer{margin-left:0;width:100%;}
-    .intro-cta{width:100%;}
+    .header-linkedin{width:clamp(26px,2.25vw,43px);height:clamp(26px,2.25vw,43px);}
   }
 
-  /* ===== INTRO HERO Desktop: Bild über die volle Breite, Texte proportional wie in der Vorlage (1672×941), Textblock auf 85 % ===== */
+  /* ===== ERSTE SEITE: Treppe links, Text in der Mitte, Foto rechts ===== */
+  .intro-hero{background:#F2F5F8;overflow:hidden;}
+  .intro-hero-img{display:block;width:100%;height:auto;max-width:none;}
+  .intro-hero-inner{position:relative;width:100%;padding-top:24px;padding-bottom:36px;}
+  .intro-services{
+    margin:0;font-weight:600;font-size:clamp(12px,3.4vw,18px);line-height:1.2;
+    letter-spacing:0.15em;text-transform:uppercase;white-space:nowrap;color:#364954;
+  }
+  .intro-dot{display:inline-block;width:0.42em;height:0.42em;border-radius:50%;background:#A50826;vertical-align:0.12em;margin:0 0.9em 0 0.75em;}
+  .intro-title{
+    margin:18px 0 0;font-family:'Nunito',sans-serif;font-weight:500;color:#252425;
+    font-size:clamp(22px,7.4vw,60px);line-height:1.36;letter-spacing:-0.02em;
+  }
+  .intro-title span{display:block;white-space:nowrap;}
+  .intro-title em{
+    font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;
+    font-size:1.27em;line-height:0.8;letter-spacing:-0.02em;color:#A50826;
+  }
+  .intro-facts{display:flex;flex-direction:column;gap:14px;margin:22px 0 0;padding:0;font-family:'Nunito',sans-serif;}
+  .intro-facts li{padding-left:14px;border-left:1px solid #A9B2B8;font-size:16px;font-weight:500;line-height:1.35;color:#253745;}
+  .intro-facts strong{display:block;font-size:1.12em;font-weight:700;letter-spacing:-0.02em;color:#253745;}
+  .intro-offer{margin:26px 0 0;font-family:'Nunito',sans-serif;}
+  .intro-offer-lead{margin:0 0 7px;font-size:16px;line-height:1.3;color:#354656;}
+  .intro-cta{
+    width:100%;gap:0.9em;padding:14px 18px;border:0;border-radius:999px;background:#A50826;color:#FFFFFF;
+    font-family:'Nunito',sans-serif;font-size:clamp(14px,4vw,19px);font-weight:600;letter-spacing:0;line-height:1.25;
+  }
+  .intro-cta:hover{background:#F3F4F6;color:#A50826;box-shadow:inset 0 0 0 2px #A50826;}
+  .intro-cta svg{width:1.4em;height:1.4em;flex:none;}
+  /* Referenzen: durchgehender weisser Streifen, Logos ohne Rahmen */
+  .intro-marquee{position:relative;z-index:2;padding:6px 0;background:#FFFFFF;-webkit-mask-image:none;mask-image:none;}
+  .intro-marquee .logo-card{border:0;box-shadow:none;background:none;}
+
   @media(min-width:901px){
-    .intro-hero{height:min(49.9vw,max(45vw,calc(100svh - 84px)));padding:0;background:#EEF2F5;}
-    /* Bild in Originalproportion, um 6.4vw nach oben versetzt: Kopf auf Höhe der obersten Textzeile */
-    .intro-hero-img{
-      position:absolute;left:0;top:-6.4vw;width:100%;height:auto;max-width:none;
-      -webkit-mask-image:none;mask-image:none;
+    /* Höhe = sichtbarer Bereich unter der Kopfzeile, damit der Logo-Streifen immer im Bild ist; --u verkleinert den Inhalt bei niedrigen Fenstern mit */
+    .intro-hero{--hero-h:min(50vw,max(400px,calc(100svh - var(--header-h,84px))));--u:min(1vw,calc(var(--hero-h) / 43.5));height:var(--hero-h);}
+    .intro-hero-img{position:absolute;left:0;top:-2.5vw;}
+    .intro-hero-inner{position:absolute;left:24.07vw;top:0;width:auto;max-width:none;margin:0;padding:calc(2.6 * var(--u)) 0 0;}
+    .intro-services{font-size:calc(1.07 * var(--u));color:#253745;}
+    .intro-hero-inner{isolation:isolate;}
+    .intro-hero-inner::before{  /* hellt die Treppenkante hinter der oberen Zeile weich auf */
+      content:'';position:absolute;z-index:-1;left:calc(-3.5 * var(--u));top:calc(-0.6 * var(--u));width:calc(15 * var(--u));height:calc(7.6 * var(--u));
+      background:radial-gradient(closest-side,rgba(244,236,226,0.8) 0,rgba(244,236,226,0.62) 45%,rgba(244,236,226,0) 100%);
     }
-    .intro-hero-inner{position:absolute;left:0;top:0;max-width:none;margin:0;padding:2.6vw 0 0 4.6vw;width:auto;}
-    .intro-hero-text{max-width:none;}
-    .intro-kicker{font-size:0.83vw;letter-spacing:0.175em;line-height:1.2;white-space:nowrap;}
-    .intro-services{font-size:1.72vw;letter-spacing:0.15em;line-height:1.2;margin:0;}
-    .intro-rule{width:4.9vw;height:0.16vw;margin:1.1vw 0 1.9vw;}
-    .intro-title{font-size:3.95vw;line-height:1.08;gap:0.12em;margin-left:1.35vw;}
-    .intro-title .t2{margin-left:1.8em;}
-    .intro-title .t4{margin-left:3.3em;}
-    .intro-offer{margin-top:1.95vw;font-size:inherit;}
-    .intro-offer-lead{font-size:1.07vw;margin:0 0 0.6vw;}
-    .intro-cta{
-      width:39vw;height:4.04vw;padding:0 1.7vw;border-radius:0.4vw;white-space:nowrap;
-      font-size:1.32vw;font-weight:600;gap:1.5vw;justify-content:center;
-    }
-    .intro-cta svg{width:1.8vw;height:1.8vw;}
-    .intro-perks{
-      margin-top:0.98vw;height:2.17vw;padding:0 1.87vw;gap:1.15vw;
-      font-size:0.9vw;
-    }
-    .intro-perks svg{width:1.23vw;height:1.23vw;}
-    .intro-marquee{position:absolute;left:0;right:0;bottom:1.2vw;padding-bottom:0;}
+    .intro-title{font-size:calc(3.95 * var(--u));line-height:calc(4.85 * var(--u));margin:calc(3.35 * var(--u)) 0 0;letter-spacing:-0.024em;}
+    .intro-title em{font-size:1.17em;}  /* damit sich «g» und «h» bei engem Zeilenabstand nicht berühren */
+    .intro-facts{flex-direction:row;gap:0;margin:calc(3.35 * var(--u)) 0 0;letter-spacing:-0.012em;}
+    .intro-facts li{padding:0 calc(1.08 * var(--u));font-size:calc(1.06 * var(--u));line-height:calc(1.38 * var(--u));white-space:nowrap;}
+    .intro-facts li:first-child{padding-left:0;border-left:0;}
+    .intro-facts strong{letter-spacing:-0.045em;font-size:calc(1.22 * var(--u));line-height:calc(1.2 * var(--u));margin-bottom:calc(0.35 * var(--u));}
+    .intro-offer{margin:calc(2.2 * var(--u)) 0 0;}
+    .intro-offer-lead{letter-spacing:-0.012em;font-size:calc(1.06 * var(--u));line-height:calc(1.4 * var(--u));margin:0 0 calc(0.4 * var(--u));}
+    .intro-cta{width:calc(30.3 * var(--u));height:calc(3 * var(--u));padding:0;gap:calc(0.85 * var(--u));font-size:calc(1.06 * var(--u));letter-spacing:-0.015em;white-space:nowrap;}
+    .intro-cta svg{width:calc(1.4 * var(--u));height:calc(1.4 * var(--u));}
+    .intro-marquee{position:absolute;left:0;right:0;bottom:0;padding:0;}
+    .intro-marquee .logo-track{--logo-gap:calc(1 * var(--u));--logo-h:calc(3 * var(--u));--logo-w:calc(8.7 * var(--u));padding:0;}
+    .intro-marquee .logo-card{width:calc(11.8 * var(--u));min-width:0;height:calc(5.6 * var(--u));padding:0 calc(1.4 * var(--u));}
   }
 
 
@@ -799,10 +788,6 @@
     .mobile-panel{max-height:calc(100svh - 68px);overflow-y:auto;box-shadow:0 12px 24px rgba(37,51,64,0.12);}
     .mobile-panel a{padding:14px 0;font-size:15px;}
     .mobile-panel a.btn-gold{color:#FFFFFF;border-bottom:0;padding:13px 26px;}
-
-    /* Erste Seite: TRAINING • COACHING • CONSULTING auf eine Zeile */
-    .intro-services{font-size:clamp(13px,3.9vw,16px);letter-spacing:0.12em;white-space:nowrap;}
-    .intro-rule{margin:12px 0 22px;}
 
     /* Seite 2: Claim kompakter, damit die Wörter nicht einzeln umbrechen */
     .our-focus .kicker{font-size:22px;letter-spacing:3px;}
@@ -829,23 +814,8 @@
     /* Projekte-Bild: Schrift unten rechts */
     .projekte-quote-inner{align-items:flex-end;padding-bottom:30px;}
 
-    /* Startseite: Claim oben über volle Breite, Frau rechts, Leadership/Sales/Mental Health links daneben */
-    .intro-hero{position:relative;display:block;}
-    .intro-hero-img{
-      position:absolute;top:58px;right:0;width:58%;height:310px;max-width:none;
-      object-fit:cover;object-position:86% 8%;
-      -webkit-mask-image:linear-gradient(to right,transparent 0,#000 28%),linear-gradient(to bottom,#000 78%,transparent 100%);
-              mask-image:linear-gradient(to right,transparent 0,#000 28%),linear-gradient(to bottom,#000 78%,transparent 100%);
-      -webkit-mask-composite:source-in;mask-composite:intersect;
-    }
-    .intro-hero-inner{position:relative;padding-top:20px;padding-bottom:24px;}
-    .intro-rule{margin:10px 0 0;}
-    .intro-title{position:relative;z-index:1;margin-top:34px;min-height:248px;font-size:clamp(25px,7.4vw,31px);gap:0.28em;}
-    .intro-title .t2{margin-left:0.7em;}
-    .intro-title .t4{margin-left:1.4em;white-space:nowrap !important;max-width:none !important;width:max-content;}
     /* Seite 2: die drei Format-Bilder nochmals ca. ⅓ höher */
     .wide-image-section.camera .wide-image{height:500px;}
-    .intro-offer{margin-top:22px;}
 
     /* Kontakt: weniger Leerraum zwischen Überschrift und Karte */
     .kontakt-head{padding-top:30px;margin-bottom:18px;}
@@ -865,49 +835,53 @@
 
 <header>
   <div class="wrap nav-row">
-    <a href="#start" class="logo-link"><img class="logo-img" src="Bilder_website/liga-one-logo-wordmark-white.png" alt="LIGA ONE Consulting GmbH"></a>
+    <a href="#start" class="logo-link"><img class="logo-img" src="Bilder_website/liga-one-logo-wordmark-white-eins.png" alt="LIGA ONE Consulting GmbH"></a>
     <nav class="main-nav nav-links">
-      <a href="#start">HOME</a>
-      <a href="#training" class="nav-2line"><span>Business</span><span>Training</span></a>
-      <a href="#coaching" class="nav-2line"><span>Business</span><span>Coaching</span></a>
-      <a href="#methoden">METHODEN</a>
-      <a href="#projekte">PROJEKTE</a>
-      <a href="#kontakt">KONTAKT</a>
+      <a href="#start">Home</a>
+      <a href="#training">Training</a>
+      <a href="#coaching">Coaching</a>
+      <a href="#methoden">Methoden</a>
+      <a href="#projekte">Projekte</a>
+      <a href="#kontakt">Kontakt</a>
     </nav>
     <div class="header-actions">
-      <a href="#kontakt" class="btn-gold header-cta">free LIVE-Workshop</a>
+      <a href="#kontakt" class="btn-gold header-cta" data-anfrage="allgemein">Erstgespräch buchen <svg class="cta-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 20 4M7 4h13v13"/></svg></a>
       <a href="https://www.linkedin.com/in/kathrin-grajez-935718133" class="header-linkedin" target="_blank" rel="noopener" aria-label="LinkedIn-Profil (öffnet in neuem Tab)"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="currentColor"/><path fill="#FFFFFF" class="li-glyph" d="M11.2 14.1h2.9v9.3h-2.9zM12.65 9.6a1.68 1.68 0 1 1 0 3.36 1.68 1.68 0 0 1 0-3.36zM15.9 14.1h2.78v1.27h.04c.39-.73 1.33-1.5 2.74-1.5 2.93 0 3.47 1.93 3.47 4.44v5.09h-2.9v-4.51c0-1.08-.02-2.46-1.5-2.46-1.5 0-1.73 1.17-1.73 2.38v4.59h-2.9z"/></svg></a>
     </div>
     <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
   </div>
   <div class="mobile-panel" id="mobilePanel">
-    <a href="#start">HOME</a>
-    <a href="#training">Business Training</a>
-    <a href="#coaching">Business Coaching</a>
+    <a href="#start">Home</a>
+    <a href="#training">Training</a>
+    <a href="#coaching">Coaching</a>
     <a href="#methoden">Methoden</a>
     <a href="#projekte">Projekte</a>
     <a href="#kontakt">Kontakt</a>
-    <a href="#kontakt" class="btn-gold">free LIVE-Workshop</a>
+    <a href="#kontakt" class="btn-gold" data-anfrage="allgemein">Erstgespräch buchen</a>
     <a href="https://www.linkedin.com/in/kathrin-grajez-935718133" target="_blank" rel="noopener">LinkedIn</a>
   </div>
 </header>
 
 <section class="intro-hero" id="start">
-  <img class="intro-hero-img" src="Bilder_website/hero-start-bg.jpg" alt="Kathrin Grajez, Trainerin und Coach von LIGA ONE, im Vortrag">
+  <picture>
+    <source media="(min-width:901px)" srcset="Bilder_website/hero-treppe-bg.jpg" width="3200" height="1600">
+    <img class="intro-hero-img" src="Bilder_website/hero-treppe-mobil.jpg" width="1200" height="817" alt="Kathrin Grajez, Trainerin und Coach von LIGA ONE, im Vortrag; links eine geschwungene Treppe mit rotem Handlauf">
+  </picture>
   <div class="wrap intro-hero-inner">
-    <div class="intro-hero-text">
-      <p class="intro-services">Training<span class="intro-dot" aria-hidden="true"></span>Coaching<span class="intro-dot" aria-hidden="true"></span>Consulting</p>
-      <span class="intro-rule" aria-hidden="true"></span>
-      <h1 class="intro-title">
-        <span class="t1">Leadership</span>
-        <span class="t2">Sales</span>
-        <span class="t4">Mental Health</span>
-      </h1>
-      <div class="intro-offer">
-        <p class="intro-offer-lead">für ein erstes Kennenlernen</p>
-        <a href="#kontakt" class="btn btn-primary intro-cta">free LIVE-Workshop mit Business Actor anfragen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></a>
-        <p class="intro-perks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13M12 8c-1.5-3-5.5-4-5.5-1.5S10 8 12 8zM12 8c1.5-3 5.5-4 5.5-1.5S14 8 12 8z"/></svg><span>kostenlos</span><i aria-hidden="true">|</i><span>Inhouse</span><i aria-hidden="true">|</i><span>Ihre Fokusthemen</span></p>
-      </div>
+    <p class="intro-services">Consulting<span class="intro-dot" aria-hidden="true"></span>Training<span class="intro-dot" aria-hidden="true"></span>Coaching</p>
+    <h1 class="intro-title" lang="en">
+      <span>Leading through <em>Change.</em></span>
+      <span>Strengthening <em>Leadership.</em></span>
+      <span>Transforming <em>Sales.</em></span>
+    </h1>
+    <ul class="intro-facts">
+      <li><strong>20 Jahre</strong>Erfahrung</li>
+      <li><strong>Fach- &amp; Methodenkompetenz</strong>kombiniert mit<br>psychologischer Expertise</li>
+      <li><strong>Unternehmensspezifisch</strong>abgestimmt auf Werte, Ziele<br>&amp; Marktanforderungen</li>
+    </ul>
+    <div class="intro-offer">
+      <p class="intro-offer-lead">Für ein erstes Kennenlernen:</p>
+      <a href="#kontakt" class="btn intro-cta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5h20M4 3.5v12.5h16V3.5M12 16v2.5M7 21.5l5-3 5 3M8 12l3-3 2 1.5 3-3.5"/></svg>Free Inhouse-Workshop mit Business Actor buchen</a>
     </div>
   </div>
   <div class="logo-marquee intro-marquee" aria-label="Referenzunternehmen">
@@ -943,7 +917,7 @@
       <span class="kicker">20 Jahre</span>
       <span class="focus-kicker-line" aria-hidden="true"></span>
     </div>
-    <h2 class="focus-claim focus-claim-spaced"><span>Training</span><span class="focus-dot" aria-hidden="true"></span><span>Coaching</span><span class="focus-dot" aria-hidden="true"></span><span>Consulting</span></h2>
+    <h2 class="focus-claim focus-claim-spaced"><span>Consulting</span><span class="focus-dot" aria-hidden="true"></span><span>Training</span><span class="focus-dot" aria-hidden="true"></span><span>Coaching</span></h2>
     <p class="focus-sub">THAT&nbsp;WORKS.</p>
     <h2 class="focus-claim loose">Results That Last<span class="focus-end-dot">.</span></h2>
   </div>
@@ -1257,7 +1231,7 @@
 
         <fieldset class="kf-choice">
           <legend class="kf-sr">Ihr Anliegen</legend>
-          <label class="kf-radio"><input type="radio" name="anfrageart" value="workshop" checked> Kostenlosen LIVE-Workshop anfragen</label>
+          <label class="kf-radio"><input type="radio" name="anfrageart" value="workshop" checked> Kostenlosen Inhouse-Workshop anfragen</label>
           <label class="kf-radio"><input type="radio" name="anfrageart" value="allgemein"> Allgemeine Anfrage / Erstgespräch</label>
         </fieldset>
 
@@ -1512,11 +1486,11 @@
       }
     });
 
-    // LIVE-Workshop-Buttons (Kopfzeile, Handy-Menü, Startseite): Workshop vorauswählen und direkt zum Formular
+    // Buttons (Kopfzeile/Handy-Menü: Erstgespräch, Startseite: Inhouse-Workshop): Anliegen vorauswählen und direkt zum Formular
     document.querySelectorAll('.header-cta, .mobile-panel .btn-gold, .intro-cta').forEach(btn => {
       btn.addEventListener('click', (e) => {
         e.preventDefault();
-        kontaktForm.querySelector('input[name="anfrageart"][value="workshop"]').checked = true;
+        kontaktForm.querySelector(`input[name="anfrageart"][value="${btn.dataset.anfrage || 'workshop'}"]`).checked = true;
         if (typeof panel !== 'undefined' && panel) panel.classList.remove('open');
         const headerH = headerEl ? headerEl.offsetHeight : 0;
         window.scrollTo({ top: window.scrollY + kontaktForm.getBoundingClientRect().top - headerH - 24, behavior: 'smooth' });

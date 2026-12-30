@@ -13,7 +13,7 @@ const nodemailer = require('nodemailer');
 const MIN_MS = 3000;          // schneller ausgefüllt = Bot
 const MAX_PRO_STUNDE = 5;     // Anfragen pro IP-Adresse und Stunde (je Server-Instanz)
 const ARTEN = {
-  workshop: 'Kostenlosen LIVE-Workshop anfragen',
+  workshop: 'Kostenlosen Inhouse-Workshop anfragen',
   allgemein: 'Allgemeine Anfrage / Erstgespräch',
 };
 const FEHLER_VERSAND = 'Ihre Anfrage konnte leider nicht gesendet werden. Bitte versuchen Sie es in einem Moment erneut oder schreiben Sie uns an info@liga-one-gmbh.ch. Ihre Eingaben bleiben erhalten.';
@@ -109,7 +109,7 @@ module.exports = async function handler(req, res) {
   });
 
   const datum = new Date().toLocaleString('de-CH', { timeZone: 'Europe/Zurich' });
-  const betreff = (art === 'workshop' ? 'LIVE-Workshop-Anfrage' : 'Allgemeine Anfrage') + ' – ' + unternehmen;
+  const betreff = (art === 'workshop' ? 'Inhouse-Workshop-Anfrage' : 'Allgemeine Anfrage') + ' – ' + unternehmen;
   const inhalt = [
     'Neue Anfrage über die Website (Kontaktformular „L!GA ONE kennenlernen“)',
     '',
