@@ -1,0 +1,1546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LIGA ONE Consulting GmbH — Consulting, Training, Coaching</title>
+<meta name="description" content="LIGA ONE Consulting supports leaders, teams and organisations in leadership, sales, mental strength and modern collaboration.">
+<!-- Vorschau beim Teilen des Links (LinkedIn, WhatsApp) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="LIGA ONE">
+<meta property="og:url" content="https://www.liga-one.com/en/">
+<meta property="og:title" content="LIGA ONE – Consulting, Training, Coaching">
+<meta property="og:description" content="Leading through Change. Strengthening Leadership. Transforming Sales.">
+<meta property="og:image" content="https://www.liga-one.com/Bilder_website/vorschaubild-teilen.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LIGA ONE: Leading through Change. Strengthening Leadership. Transforming Sales.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.liga-one.com/en/">
+<link rel="alternate" hreflang="de" href="https://www.liga-one.com/">
+<link rel="alternate" hreflang="en" href="https://www.liga-one.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.liga-one.com/">
+<link rel="icon" href="/Bilder_website/liga-one-logo-full.png">
+<link href="/assets/fonts/fonts.css" rel="stylesheet">
+<style>
+  :root{
+    --bg-main:#F7F8FA;
+    --bg-white:#FFFFFF;
+    --text-primary:#253340;
+    --text-body:#4A4A4A;
+    --text-secondary:#5B6E7F;
+    --bg-dark:#485666;
+    --header-bg:#849AA8;
+    --blue-grey:#99AABA;
+    --bg-soft-bluegrey:#EDF1F5;
+    --bg-page2:#E9EDF1;
+    --accent-red:#C00827;
+    --red-secondary:#D93C55;
+    --red-dark:#8B1A2D;
+    --bg-soft-red:#FAE8EB;
+    --white:#FFFFFF;
+    --max-w:1240px;
+    --radius-card:20px;
+    --radius-img:24px;
+    --radius-btn:10px;
+    --shadow-soft:0 16px 40px rgba(26,37,48,0.08);
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+    background:var(--bg-main);
+    color:var(--text-body);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{text-decoration:none;color:inherit;}
+  ul{margin:0;padding:0;list-style:none;}
+  section{position:relative;}
+
+  .wrap{max-width:var(--max-w);margin:0 auto;padding:0 24px;}
+  @media(min-width:768px){.wrap{padding:0 48px;}}
+  @media(min-width:1200px){.wrap{padding:0 64px;}}
+
+  .kicker{
+    display:inline-block;
+    font-weight:600;
+    font-size:clamp(12px,1vw,14px);
+    letter-spacing:1.4px;
+    text-transform:uppercase;
+    color:var(--accent-red);
+    margin-bottom:16px;
+  }
+  .kicker.on-dark{color:#F0AEB8;}
+
+  h1,h2,h3,h4{margin:0;color:var(--text-primary);font-weight:800;}
+  .h2-section{font-size:clamp(32px,4vw,56px);line-height:1.12;letter-spacing:-1.2px;}
+  .h3-normal{font-size:clamp(26px,2.6vw,40px);line-height:1.2;letter-spacing:-0.5px;font-weight:700;}
+  .h4-card{font-size:clamp(20px,1.6vw,26px);line-height:1.25;font-weight:700;}
+
+  .subheadline{
+    font-weight:500;
+    font-size:clamp(17px,1.4vw,23px);
+    line-height:1.4;
+    color:var(--text-secondary);
+    max-width:760px;
+  }
+  .body-text{font-size:clamp(16px,1vw,18px);line-height:1.65;color:var(--text-body);}
+  .on-dark{color:#FFFFFF;}
+  .on-dark .subheadline{color:#D7DEE5;}
+  .on-dark .body-text{color:#DDE3E9;}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;
+    font-weight:700;font-size:clamp(15px,1vw,17px);letter-spacing:0.4px;
+    padding:16px 30px;border-radius:var(--radius-btn);
+    border:1.5px solid transparent;
+    cursor:pointer;transition:background .18s ease,border-color .18s ease,color .18s ease;
+  }
+  .btn-primary{background:var(--accent-red);color:#fff;}
+  .btn-primary:hover{background:var(--red-dark);}
+  .btn-secondary{background:transparent;color:var(--text-primary);border-color:var(--text-primary);}
+  .btn-secondary:hover{background:var(--text-primary);color:#fff;}
+  .btn-secondary.on-dark{color:#fff;border-color:#fff;}
+  .btn-secondary.on-dark:hover{background:#fff;color:var(--text-primary);}
+  .btn-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:36px;justify-content:center;}
+  .btn-row.left{justify-content:flex-start;}
+
+  .section-head{margin-bottom:56px;max-width:780px;}
+  .section-head .h2-section{margin-bottom:20px;}
+  .section-pad{padding:104px 0;}
+  @media(max-width:900px){.section-pad{padding:76px 0;}}
+
+  /* ===== HEADER ===== */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:var(--header-bg);
+    width:100%;
+  }
+  .nav-row{display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:20px;height:68px;}
+  @media(min-width:768px){.nav-row{height:84px;}}
+  .logo-link{display:inline-flex;align-items:center;grid-column:1;}
+  .logo-img{
+    display:block;width:auto;height:auto;
+    max-width:110px;max-height:52px;object-fit:contain;
+  }
+  @media(min-width:768px){.logo-img{max-width:140px;max-height:64px;}}
+  nav.main-nav{
+    grid-column:2;
+    display:flex;align-items:center;
+    justify-content:flex-start;
+    padding-left:0;
+    gap:16px;
+  }
+  @media(min-width:1200px){nav.main-nav{gap:24px;padding-left:clamp(0px,2vw,40px);}}  /* Platz für sechs Menüpunkte inkl. PROJEKTE */
+  nav.main-nav a{
+    position:relative;
+    font-weight:500;font-size:15px;color:#FFFFFF;
+    letter-spacing:0.5px;text-transform:uppercase;
+    transition:color .15s ease;white-space:nowrap;
+    padding-bottom:8px;
+  }
+  @media(min-width:1200px){nav.main-nav a{font-size:16px;}}
+  nav.main-nav a:hover,
+  nav.main-nav a.active{color:var(--accent-red);}
+  nav.main-nav a.active::after{
+    content:'';position:absolute;left:50%;bottom:0;
+    transform:translateX(-50%);width:22px;height:2px;
+    background:var(--accent-red);border-radius:2px;
+  }
+  nav.main-nav a.nav-2line{
+    display:flex;flex-direction:column;align-items:center;
+    text-align:center;line-height:1.2;gap:1px;
+  }
+  nav.main-nav a.nav-2line span{display:block;}
+  nav.main-nav a[href="#start"].active::after{display:none;}
+  .nav-links{display:none;}
+  @media(min-width:1080px){.nav-links{display:flex;}}
+  .header-actions{display:none;grid-column:3;align-items:center;gap:14px;}
+  @media(min-width:1080px){.header-actions{display:flex;}}
+  .header-cta{display:inline-flex;}
+  .header-linkedin{display:inline-flex;width:34px;height:34px;color:#0A66C2;transition:color .18s ease,transform .18s ease;}
+  .header-linkedin svg{width:100%;height:100%;}
+  .header-linkedin .li-glyph{transition:fill .18s ease;}
+  .header-linkedin:hover{color:#004182;transform:translateY(-1px);}
+  .btn-gold{
+    background:var(--accent-red);color:#FFFFFF;font-weight:700;
+    font-size:14px;letter-spacing:1px;text-transform:uppercase;
+    padding:13px 26px;border-radius:999px;border:none;
+    display:inline-flex;align-items:center;justify-content:center;
+    transition:background .18s ease;white-space:nowrap;
+  }
+  .btn-gold:hover{background:var(--red-dark);}
+  .menu-toggle{
+    display:flex;flex-direction:column;justify-content:center;gap:5px;
+    width:40px;height:40px;background:none;border:none;cursor:pointer;
+    justify-self:end;grid-column:3;
+  }
+  @media(min-width:1080px){.menu-toggle{display:none;}}
+  .menu-toggle span{display:block;height:2px;background:#fff;border-radius:2px;}
+  .mobile-panel{
+    display:none;flex-direction:column;gap:2px;
+    background:#fff;border-top:1px solid rgba(37,51,64,0.08);
+    padding:8px 24px 20px;
+  }
+  .mobile-panel.open{display:flex;}
+  .mobile-panel a{
+    padding:12px 0;font-weight:500;font-size:15px;letter-spacing:0.4px;
+    text-transform:uppercase;color:var(--text-primary);
+    border-bottom:1px solid rgba(37,51,64,0.06);
+  }
+  .mobile-panel a.active{color:var(--accent-red);}
+  .mobile-panel .btn-gold{margin-top:16px;width:100%;}
+  @media(min-width:1080px){.mobile-panel{display:none !important;}}
+
+  /* ===== WIDE IMAGE BANDS ===== */
+  .wide-image-section{padding:0 0 64px;background:var(--bg-main);}
+  @media(min-width:1024px){.wide-image-section{padding:0 0 96px;}}
+  /* Seite 2 (drei Formate + Claim) auf eigenem, sehr hellem Grau; Oberkante mittig im Abstand zu Seite 1 */
+  .wide-image-section.camera{position:relative;z-index:1;margin-top:24px;padding-top:24px;padding-bottom:6px;background:var(--bg-page2);}
+  .wide-image-section.mountain{padding-top:64px;}
+  @media(min-width:1024px){.wide-image-section.mountain{padding-top:120px;padding-bottom:120px;}}
+  .wide-image{
+    max-width:1240px;margin:0 auto;border-radius:24px;overflow:hidden;
+    border:1px solid rgba(37,51,64,0.10);box-shadow:var(--shadow-soft);
+    height:280px;
+  }
+  @media(min-width:768px){.wide-image{height:340px;}}
+  @media(min-width:1024px){.wide-image{height:440px;}}
+  @media(min-width:1024px){.wide-image-section.camera .wide-image{height:380px;}}
+  .wide-image img{width:100%;height:100%;object-fit:cover;object-position:center;}
+
+  /* ===== Fokus: drei Formate ===== */
+  .our-focus-rest{padding-top:0;}
+  .wide-image-section.camera .wide-image{position:relative;}
+  .focus-overlay{
+    position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);
+    gap:8px;padding:0;background:var(--bg-page2);border-radius:inherit;overflow:hidden;
+  }
+  .focus-card{
+    position:relative;overflow:hidden;border-radius:14px;container-type:inline-size;
+  }
+  .focus-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  .focus-card::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(12,18,26,0.55) 0%,rgba(12,18,26,0.18) 50%,rgba(12,18,26,0.3) 100%);
+  }
+  .focus-card-text{
+    position:absolute;left:0;right:0;top:10%;z-index:1;padding:0 12px;
+    display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;color:#FFFFFF;
+  }
+  .focus-card-label{
+    font-family:'Inter',sans-serif;font-weight:800;text-transform:uppercase;white-space:nowrap;
+    letter-spacing:0.02em;line-height:1;font-size:clamp(26px,13cqi,76px);
+    text-shadow:0 2px 18px rgba(0,0,0,0.25);
+  }
+  @media(max-width:767px){
+    .focus-overlay{grid-template-columns:1fr;grid-template-rows:repeat(3,1fr);gap:6px;}
+    .focus-card{border-radius:10px;}
+    .focus-card-text{top:50%;transform:translateY(-50%);gap:4px;}
+    .focus-card-label{font-size:clamp(30px,9.5cqi,38px);}
+    .focus-card::after{background:rgba(12,18,26,0.28);}
+    .focus-card img{object-position:50% 35% !important;}
+  }
+
+  /* ===== OUR FOCUS ===== */
+  .our-focus{background:var(--bg-page2);padding:0 0 48px;text-align:center;}
+  .our-focus.our-focus-rest{background:var(--bg-main);padding-bottom:0;}
+  .focus-kicker-row{
+    display:flex;align-items:center;justify-content:center;gap:14px;
+    margin-bottom:6px;
+  }
+  @media(min-width:768px){.focus-kicker-row{margin-bottom:8px;}}
+  @media(min-width:1024px){.focus-kicker-row{margin-bottom:9px;}}
+  .focus-kicker-line{height:1px;width:30px;background:#C5D6E7;flex:0 0 auto;}
+  @media(min-width:768px){.focus-kicker-line{width:44px;}}
+  @media(min-width:1024px){.focus-kicker-line{width:56px;}}
+  .our-focus .kicker{
+    margin-bottom:0;font-weight:700;
+    font-size:clamp(26px,1.8vw,30px);letter-spacing:4.8px;
+  }
+  .focus-claim{
+    margin:0;text-align:center;color:#253340;font-weight:700;text-transform:uppercase;
+    line-height:1.1;letter-spacing:0.08em;
+    font-size:clamp(24px,2.33vw + 17px,52px);
+  }
+  .focus-claim.loose{font-size:clamp(22px,2.22vw + 15px,48px);}
+  .focus-sub{
+    margin:0;text-align:center;color:#4A4A4A;font-weight:300;text-transform:uppercase;
+    line-height:1.1;letter-spacing:0.12em;
+    font-size:clamp(18px,1.67vw + 13px,38px);
+  }
+  .focus-sub{margin-top:14px;}
+  .focus-claim.loose{margin-top:16px;}
+  @media(min-width:768px){
+    .focus-sub{margin-top:18px;}
+    .focus-claim.loose{margin-top:21px;}
+  }
+  @media(min-width:1024px){
+    .focus-sub{margin-top:21px;}
+    .focus-claim.loose{margin-top:26px;}
+  }
+  .focus-claim-spaced{
+    display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;
+  }
+  @media(min-width:768px){.focus-claim-spaced{gap:10px;}}
+  @media(min-width:1024px){.focus-claim-spaced{gap:14px;}}
+  .focus-dot{
+    width:5px;height:5px;border-radius:50%;background:#C00827;flex:0 0 auto;
+  }
+  @media(min-width:768px){.focus-dot{width:6px;height:6px;}}
+  @media(min-width:1024px){.focus-dot{width:8px;height:8px;}}
+  .focus-end-dot{color:var(--accent-red);}
+  /* TRAINING · COACHING · CONSULTING leuchten nacheinander im LIGA-ONE-Rot auf (Endlosschleife) */
+  .focus-claim-spaced > span:not(.focus-dot){animation:focus-word-glow 4.5s ease-in-out infinite;}
+  .focus-claim-spaced > span:nth-of-type(3){animation-delay:1.5s;}
+  .focus-claim-spaced > span:nth-of-type(5){animation-delay:3s;}
+  @keyframes focus-word-glow{
+    0%,38%,100%{color:#253340;}
+    9%,29%{color:var(--accent-red);}
+  }
+  @media(prefers-reduced-motion:reduce){
+    .focus-claim-spaced > span:not(.focus-dot){animation:none;}
+  }
+
+  /* ===== Referenzen-Logoband ===== */
+  .our-focus-spacer{height:16px;}
+  @media(min-width:768px){.our-focus-spacer{height:18px;}}
+  @media(min-width:1024px){.our-focus-spacer{height:20px;}}
+  .logo-refs{background:var(--bg-main);padding:52px 0;}  /* gleiches Hellgrau wie der Fokus-Bereich darüber */
+  @media(min-width:768px){.logo-refs{padding:64px 0;}}
+  @media(min-width:1024px){.logo-refs{padding:76px 0;}}
+  .logo-refs-title{
+    margin:0 0 32px;padding:0 24px;text-align:center;
+    /* gleiche Typo wie „RESULTS THAT LAST.“ (.focus-claim.loose) */
+    font-family:'Inter',sans-serif;font-weight:700;color:#253340;text-transform:uppercase;
+    font-size:clamp(22px,2.22vw + 15px,48px);line-height:1.1;letter-spacing:0.08em;
+  }
+  @media(min-width:768px){.logo-refs-title{margin-bottom:38px;}}
+  @media(min-width:1024px){.logo-refs-title{margin-bottom:44px;}}
+  .logo-marquee{
+    width:100%;overflow:hidden;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%);
+            mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%);
+  }
+  .logo-track{
+    --logo-gap:22px;--logo-h:38px;--logo-w:120px;
+    display:flex;align-items:center;width:max-content;white-space:nowrap;
+    padding:4px 0;
+    animation:logo-scroll 34s linear infinite;
+  }
+  .logo-marquee:hover .logo-track{animation-play-state:paused;}
+  @keyframes logo-scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+  .logo-card{
+    flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+    min-width:160px;height:84px;padding:18px 24px;margin-right:var(--logo-gap);
+    background:#FFFFFF;border:1px solid #D8DEE5;border-radius:2px;
+    box-shadow:0 4px 14px rgba(37,51,64,0.04);
+    transition:all 0.3s ease;
+  }
+  .logo-card img{
+    display:block;margin:0 auto;width:auto;height:var(--logo-h);
+    max-height:var(--logo-h);max-width:var(--logo-w);object-fit:contain;
+    transition:all 0.3s ease;
+  }
+  .logo-card:hover{border-color:#AEB8C3;transform:translateY(-2px);}
+  @media(min-width:768px){
+    .logo-track{--logo-gap:28px;--logo-h:48px;--logo-w:140px;animation-duration:44s;}
+    .logo-card{min-width:190px;height:98px;padding:20px 26px;}
+  }
+  @media(min-width:1024px){
+    .logo-track{--logo-gap:34px;--logo-h:54px;--logo-w:150px;animation-duration:55s;}
+    .logo-card{min-width:210px;height:110px;padding:22px 30px;}
+  }
+  @media(prefers-reduced-motion:reduce){
+    .logo-marquee{overflow-x:auto;}
+    .logo-track{animation:none;}
+  }
+
+  /* ===== CARDS ===== */
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;}
+  @media(max-width:1024px){.grid-4{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:560px){.grid-4{grid-template-columns:1fr;}}
+  .grid-methods{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+  @media(max-width:900px){.grid-methods{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:600px){.grid-methods{grid-template-columns:1fr;}}
+
+  .card{
+    background:#fff;border-radius:var(--radius-card);padding:36px 30px;
+    border:1px solid rgba(37,51,64,0.07);
+  }
+  .card p{margin:12px 0 0;}
+  .icon-tile{
+    width:56px;height:56px;border-radius:14px;background:var(--bg-soft-bluegrey);
+    display:flex;align-items:center;justify-content:center;margin-bottom:22px;
+  }
+  .icon-tile svg{width:26px;height:26px;stroke:var(--accent-red);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
+
+  .media-card{
+    background:#fff;border-radius:var(--radius-card);overflow:hidden;
+    border:1px solid rgba(37,51,64,0.07);
+  }
+  .media-card .thumb{aspect-ratio:4/3;overflow:hidden;}
+  .media-card .thumb img{width:100%;height:100%;object-fit:cover;}
+  .media-card .thumb.icon-thumb{
+    display:flex;align-items:center;justify-content:center;background:var(--bg-soft-bluegrey);
+  }
+  .media-card .thumb.icon-thumb svg{width:52px;height:52px;stroke:var(--accent-red);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+  .media-card .body{padding:26px 26px 30px;}
+  .media-card .body p{margin:10px 0 0;}
+  .card-note{font-size:14px;font-weight:400;color:var(--text-secondary);margin-left:6px;letter-spacing:0;white-space:nowrap;}
+
+  /* ===== TRAINING ===== */
+  .training{background:var(--bg-soft-bluegrey);}
+  /* „BUSINESS TRAINING“ ca. 1 cm unter der Oberkante der grauen Fläche */
+  .section-pad.training,#coaching.section-pad,#methoden.section-pad{padding-top:38px;}
+  .training .section-head .kicker,#coaching .section-head .kicker,#methoden .section-head .kicker{font-size:clamp(20px,1.8vw,28px);font-weight:700;letter-spacing:2px;margin-bottom:18px;}
+  .training-intro{margin-top:0;}
+  /* breiter, damit der Einleitungstext am Desktop auf 3 Zeilen passt */
+  .training .section-head,.training .training-intro .subheadline{max-width:1000px;}
+  #coaching .section-head .subheadline{margin-top:0;}
+  #methoden .section-head .subheadline{margin-top:0;}
+  .methoden-intro{margin:14px 0 0;max-width:none;}
+  #methoden .section-head{max-width:none;margin-bottom:22px;}
+  /* Karten enden direkt unter dem Text */
+  #methoden .grid-methods{align-items:start;}
+  #methoden .media-card .body{padding-bottom:18px;}
+  /* Kontakt schliesst direkt an die Methoden-Karten an */
+  #methoden.section-pad{padding-bottom:40px;}
+  .training-intro p{margin:0 0 14px;}
+  .training-intro p:last-child{margin-bottom:0;}
+  .train-grid{align-items:stretch;}
+  /* Überschrift jeweils über der Karte */
+  .train-title{margin:0 0 14px;color:var(--text-primary);font-weight:800;letter-spacing:0.02em;
+    font-size:clamp(20px,1.5vw,24px);line-height:1.2;
+    display:flex;align-items:center;justify-content:center;gap:10px;text-align:center;}
+  /* roter Punkt wie zwischen TRAINING · COACHING · CONSULTING */
+  .train-title::before{content:"";flex:0 0 auto;width:8px;height:8px;border-radius:50%;background:var(--accent-red);}
+  .train-card{
+    position:relative;overflow:hidden;
+    border-radius:var(--radius-card);
+    border:1px solid rgba(37,51,64,0.07);
+    min-height:300px;flex:1 1 auto;
+    display:flex;align-items:flex-end;
+  }
+  @media(max-width:1024px){.train-card{min-height:280px;}}
+  /* alle Karten einer Reihe gleich hoch, auch wenn eine mehr Text hat */
+  .train-item{display:flex;flex-direction:column;}
+  .train-bg{
+    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+    filter:blur(3px) saturate(0.92);transform:scale(1.1);
+  }
+  .train-overlay{
+    position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(30,40,52,0.12) 0%, rgba(24,32,42,0.82) 100%);
+  }
+  .train-content{position:relative;z-index:2;padding:28px 26px 30px;}
+  .train-content h3{color:#fff;margin-bottom:10px;}
+  .train-content .body-text{color:#E7EAED;font-size:15px;line-height:1.55;}
+  .train-sub{margin:0;color:#FFFFFF;font-weight:700;font-size:clamp(14px,1.15vw,16px);line-height:1.3;white-space:nowrap;}
+  .train-sub-head{margin-bottom:10px;white-space:normal;}
+  .train-sub-note{margin:2px 0 10px;color:#D3DAE1;font-size:13px;font-weight:400;font-style:italic;}
+  .train-card .train-content{padding-left:22px;padding-right:18px;}
+  /* alle Karten: Text oben beginnen (wie bei Leadership) */
+  .train-card{align-items:flex-start;}
+  .train-card .train-content > .body-text:first-child{margin-top:0;}
+  .train-card .train-content .body-text{font-size:14.5px;line-height:1.45;margin:0;}
+  .train-content .body-text + .train-list{margin-top:12px;}
+  .train-list li{position:relative;padding-left:16px;color:#E7EAED;font-size:14.5px;line-height:1.45;margin-bottom:3px;}
+  .train-list li::before{content:"";position:absolute;left:0;top:0.6em;width:6px;height:6px;border-radius:50%;background:var(--accent-red);}
+  /* Business-Training-Karten: Grundzustand = nur Bild (klar), Text ausgeblendet.
+     Text erscheint, wenn die Karte in der Lauflicht-Reihenfolge dran ist (.is-showing)
+     oder wenn die Maus darauf liegt. */
+  .train-card-reveal .train-bg{filter:none;transform:scale(1.02);transition:filter .7s ease,transform .9s ease;}
+  .train-card-reveal .train-overlay{opacity:0;transition:opacity .7s ease;}
+  .train-card-reveal .train-content{opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease;}
+  .train-card-reveal.is-showing .train-bg{filter:blur(3px) saturate(0.92);transform:scale(1.1);}
+  .train-card-reveal.is-showing .train-overlay{opacity:1;}
+  .train-card-reveal.is-showing .train-content{opacity:1;transform:none;transition-delay:.25s;}
+  @media(hover:hover){
+    .train-card-reveal:hover .train-bg{filter:blur(3px) saturate(0.92);transform:scale(1.1);}
+    .train-card-reveal:hover .train-overlay{opacity:1;}
+    .train-card-reveal:hover .train-content{opacity:1;transform:none;transition-delay:.15s;}
+  }
+  /* Geräte ohne Maus (Handy/Tablet): nach dem Lauflicht bleibt der Text lesbar */
+  @media(hover:none){
+    .train-grid.is-done .train-card-reveal .train-bg{filter:blur(3px) saturate(0.92);transform:scale(1.1);}
+    .train-grid.is-done .train-card-reveal .train-overlay{opacity:1;}
+    .train-grid.is-done .train-card-reveal .train-content{opacity:1;transform:none;}
+  }
+  @media(prefers-reduced-motion:reduce){
+    .train-card-reveal .train-bg,.train-card-reveal .train-overlay,.train-card-reveal .train-content{transition:none;}
+  }
+  /* alle Karten gleichmässig abdunkeln, damit der Text oben gut lesbar ist */
+  .train-card .train-overlay{background:linear-gradient(180deg,rgba(24,32,42,0.62) 0%,rgba(24,32,42,0.85) 100%);}
+
+  /* ===== ZITAT AUF WERKZEUG-BILD (wie liga-one-gmbh.ch), gleiche Masse und Schrift wie Berg- und Knotenbild ===== */
+  .tool-quote{position:relative;overflow:hidden;width:100%;height:340px;border-bottom:3px solid var(--bg-dark);}
+  @media(min-width:768px){.tool-quote{height:420px;}}
+  @media(min-width:1024px){.tool-quote{height:500px;}}
+  .tool-quote > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%;}
+  .tool-quote::after{content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(90deg,rgba(14,22,32,0) 25%,rgba(14,22,32,0.35) 55%,rgba(14,22,32,0.55) 100%);}
+  /* Qualifizierungen laufen im unteren Teil des Werkzeug-Bildes von rechts nach links */
+  /* Handy: Zitat und Laufband untereinander; ab Tablet: Bild in fester Höhe, Zitat im oberen Drittel, Laufband unten im Bild */
+  @media(max-width:767px){.tool-quote{height:auto;}.tool-quote-inner{min-height:300px;}.quali-marquee{padding-bottom:20px;}}
+  @media(min-width:768px){
+    .tool-quote .tool-quote-inner{align-items:flex-start;padding-top:44px;}
+    .tool-quote .quali-marquee{position:absolute;left:0;right:0;bottom:22px;}
+  }
+  @media(min-width:1024px){.tool-quote .tool-quote-inner{padding-top:40px;}}
+  /* so niedrig, dass beim Sprung auf METHODEN die Überschrift darunter noch sichtbar ist */
+  @media(min-width:1024px){.tool-quote{height:clamp(420px,calc(100vh - 164px),500px);}}
+  /* links früh ausblenden, damit die Werkzeuge sichtbar bleiben */
+  .quali-marquee{position:relative;z-index:2;width:100%;overflow:hidden;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,transparent 8%,#000 38%,#000 96%,transparent 100%);
+            mask-image:linear-gradient(90deg,transparent 0,transparent 8%,#000 38%,#000 96%,transparent 100%);}
+  .quali-track{display:flex;align-items:stretch;width:max-content;animation:logo-scroll 70s linear infinite;}
+  .quali-marquee:hover .quali-track{animation-play-state:paused;}
+  .quali-card{flex:0 0 auto;width:150px;margin-right:18px;padding:12px 10px 10px;background:#FFFFFF;border:1px solid #D8DEE5;border-radius:2px;
+    box-shadow:0 4px 14px rgba(37,51,64,0.10);display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;}
+  .quali-card img{width:100%;height:72px;object-fit:contain;}
+  .quali-card span{font-size:11.5px;line-height:1.3;color:#253340;font-weight:500;}
+  @media(min-width:1024px){.quali-card{width:170px;margin-right:22px;}.quali-card img{height:84px;}.quali-card span{font-size:12.5px;}}
+  @media(prefers-reduced-motion:reduce){.quali-marquee{overflow-x:auto;}.quali-track{animation:none;}}
+  .tool-quote-inner{position:relative;z-index:1;height:100%;display:flex;align-items:center;justify-content:flex-end;box-sizing:border-box;}
+  .tool-line{margin:0;width:62%;text-align:center;color:#FFFFFF;font-family:'Inter',sans-serif;font-weight:800;text-transform:uppercase;
+    letter-spacing:0.04em;line-height:1.15;font-size:clamp(18px,2vw + 6px,40px);text-shadow:0 2px 24px rgba(0,0,0,0.35);}
+  @media(min-width:900px){.tool-line{white-space:nowrap;transform:translateX(clamp(40px,8vw - 2px,113px));}}  /* ca. 3 cm nach rechts */
+  @media(max-width:640px){.tool-line{width:72%;}}
+  /* ===== ZITAT AUF KNOTEN-BILD (wie liga-one-gmbh.ch/coaching-business) ===== */
+  /* gleiche Masse wie das Bergbild (.refs-mountain): volle Breite, 340 / 420 / 500px hoch */
+  .knot-quote{position:relative;overflow:hidden;width:100%;height:340px;border-bottom:3px solid var(--bg-dark);}
+  @media(min-width:768px){.knot-quote{height:420px;}}
+  @media(min-width:1024px){.knot-quote{height:500px;}}
+  .knot-quote > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%;}
+  .knot-quote::after{content:"";position:absolute;inset:0;background:rgba(14,22,32,0.22);pointer-events:none;}
+  .knot-quote-inner{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:space-between;
+    padding-top:clamp(32px,6vw,90px);padding-bottom:clamp(28px,3.4vw,48px);box-sizing:border-box;}
+  /* gleiche Schrift wie „WOFÜR BIST DU HIER?“ im Bergbild (.mountain-question) */
+  .knot-line{margin:0;color:#FFFFFF;font-family:'Inter',sans-serif;font-weight:800;text-transform:uppercase;
+    letter-spacing:0.04em;line-height:1.05;font-size:clamp(24px,2.6vw + 8px,52px);
+    text-shadow:0 2px 24px rgba(0,0,0,0.35);}
+  .knot-line-2{text-align:right;}
+  /* ===== PROJEKTE: Kamera-Bild mit „Projekte im Fokus“, gleiche Masse und Schrift wie Knoten- und Werkzeugbild ===== */
+  .projekte-quote{position:relative;overflow:hidden;width:100%;height:340px;border-bottom:3px solid var(--bg-dark);}
+  @media(min-width:768px){.projekte-quote{height:420px;}}
+  @media(min-width:1024px){.projekte-quote{height:500px;}}
+  .projekte-quote > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;}
+  .projekte-quote::after{content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(90deg,rgba(14,22,32,0) 45%,rgba(14,22,32,0.30) 65%,rgba(14,22,32,0.50) 100%);}
+  .projekte-quote-inner{position:relative;z-index:1;height:100%;display:flex;align-items:center;justify-content:flex-end;box-sizing:border-box;}
+  .projekte-line{margin:0;text-align:right;color:#FFFFFF;font-family:'Inter',sans-serif;font-weight:800;text-transform:uppercase;
+    letter-spacing:0.04em;line-height:1.05;font-size:clamp(24px,2.6vw + 8px,52px);text-shadow:0 2px 24px rgba(0,0,0,0.35);}  /* gleiche Grösse wie „WOFÜR BIST DU HIER?“ */
+  #projekte.section-pad{padding-top:38px;}
+  #projekte .section-head{max-width:900px;}
+  #projekte .section-head .subheadline{margin:0 0 16px;max-width:none;}
+  .projekte-intro{margin:0 0 12px;}
+  /* Projekt-Kacheln: kompakt, kleine Schrift */
+  .projekt-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:32px;}
+  @media(min-width:700px){.projekt-grid{grid-template-columns:repeat(2,1fr);}}
+  @media(min-width:1024px){.projekt-grid{grid-template-columns:repeat(3,1fr);gap:22px;}}
+  .projekt-card{background:#FFFFFF;border:1px solid #D8DEE5;border-radius:16px;padding:20px 22px 22px;
+    box-shadow:0 4px 14px rgba(37,51,64,0.05);display:flex;flex-direction:column;}
+  .projekt-logo{height:36px;width:auto;max-width:150px;object-fit:contain;object-position:left center;margin-bottom:14px;}
+  @media(min-width:1024px){.projekt-col3{grid-column:3;}}  /* steht unter der oberen Athlon-Kachel */
+  .projekt-logo-square{height:48px;margin-top:-6px;margin-bottom:8px;}
+  .projekt-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;}
+  .projekt-tags li{font-size:11px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#253340;
+    background:#EDF1F5;border-radius:999px;padding:4px 10px;}
+  .projekt-tags li.is-branche{background:#253340;color:#FFFFFF;}
+  .projekt-tags li.is-highlight{background:var(--accent-red);color:#FFFFFF;}
+  .projekt-card h3{margin:0 0 8px;font-size:14.5px;line-height:1.4;font-weight:700;color:#253340;}
+  .projekt-card p{margin:0;font-size:13.5px;line-height:1.5;color:var(--text-body);}
+  .projekt-card p.projekt-formel{margin:0 0 10px;font-size:13px;font-weight:700;letter-spacing:0.01em;color:var(--accent-red);}
+  .projekt-card p + p{margin-top:8px;}
+  .projekt-points{margin-top:8px;display:flex;flex-direction:column;gap:7px;}
+  .projekt-points li{position:relative;padding-left:15px;font-size:13.5px;line-height:1.45;color:var(--text-body);}
+  .projekt-points li::before{content:"";position:absolute;left:0;top:0.55em;width:6px;height:6px;border-radius:50%;background:var(--accent-red);}
+  .projekt-points strong{color:#253340;font-weight:700;}
+  .projekt-card p strong{color:var(--accent-red);font-weight:600;}
+  #projekte .section-head .kicker{font-size:clamp(20px,1.8vw,28px);font-weight:700;letter-spacing:2px;margin-bottom:18px;}
+  /* Bergbild hinter dem Logoband: Logos im oberen Drittel, Frage unten rechts */
+  /* randlos über die volle Breite, wie das Schuh-Bild im Kontaktbereich */
+  .logo-refs{padding-bottom:0 !important;}
+  .refs-mountain{position:relative;height:340px;max-width:none;border-radius:0;border:0;border-bottom:3px solid var(--bg-dark);box-shadow:none;}
+  @media(min-width:768px){.refs-mountain{height:420px;}}
+  @media(min-width:1024px){.refs-mountain{height:500px;}}
+  .refs-mountain::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      radial-gradient(ellipse 65% 75% at 100% 100%,rgba(14,22,32,0.6),rgba(14,22,32,0) 70%),
+      linear-gradient(180deg,rgba(14,22,32,0.25) 0%,rgba(14,22,32,0) 40%);
+  }
+  .refs-mountain .logo-marquee{position:absolute;left:0;right:0;top:7%;z-index:2;}
+  .mountain-question{
+    position:absolute;right:5%;bottom:8%;z-index:2;margin:0;max-width:90%;
+    text-align:right;color:#FFFFFF;font-family:'Inter',sans-serif;font-weight:800;
+    text-transform:uppercase;letter-spacing:0.04em;line-height:1.05;
+    font-size:clamp(24px,2.6vw + 8px,52px);
+    text-shadow:0 2px 24px rgba(0,0,0,0.35);
+  }
+
+  /* ===== COACHING ===== */
+  /* Coaching-Themen als Kacheln – Gestaltung nach perinova.com/perinova-voice-agent-de (Blurbs) */
+  #coaching .section-head{margin-bottom:18px;}
+  .coach-cards{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;gap:22px;}
+  @media(max-width:1024px){.coach-cards{grid-template-columns:repeat(2,1fr);gap:18px;}}
+  @media(max-width:640px){.coach-cards{grid-template-columns:1fr;}}
+  /* Kachel wie bei „Methoden“: oben Bild (flacher), unten Text; Hover wird grau wie die Kopfzeile */
+  .coach-card{
+    display:flex;flex-direction:column;overflow:hidden;
+    background:#FFFFFF;border-radius:var(--radius-card);border:1px solid rgba(37,51,64,0.07);
+    box-shadow:0 2px 14px rgba(37,51,64,0.08);
+    transition:background-color .3s ease,transform .3s ease,box-shadow .3s ease;
+  }
+  .coach-card-img{display:block;width:100%;aspect-ratio:3/1;height:auto;object-fit:cover;object-position:60% 40%;}
+  .coach-card-text{padding:18px 22px 22px;}
+  .coach-card:hover{background:var(--header-bg);transform:translateY(-3px);box-shadow:0 8px 24px rgba(37,51,64,0.16);}
+  .coach-card h4{margin:0 0 6px;font-weight:700;font-size:17px;line-height:1.25;color:var(--text-primary);transition:color .3s ease;}
+  .coach-card p{margin:0;font-weight:400;font-size:15px;line-height:1.45;color:var(--text-body);transition:color .3s ease;}
+  .coach-card:hover h4,.coach-card:hover p{color:#FFFFFF;}
+  /* Beschreibung skaliert mit der Kartenbreite, damit sie höchstens zwei Zeilen braucht */
+  .coach-card{container-type:inline-size;}
+  .coach-card p{font-size:clamp(11.5px,4.15cqi,15px);}
+
+
+  /* ===== KONTAKT (nach Vorbild liga-one-gmbh.ch/kontakt) ===== */
+  .kontakt{background:var(--bg-main);padding-bottom:88px;}  /* Hellgrau wie HOME/Fokus: weisses Formular hebt sich ab */
+  .kontakt-banner{border-bottom:3px solid var(--bg-dark);}
+  .kontakt-banner img{width:100%;height:clamp(200px,34vw,490px);object-fit:cover;object-position:center 60%;}
+  /* „STEP ONE“ im Schuh-Bild, rechts neben den Schuhen (wie liga-one-gmbh.ch/kontakt) */
+  .kontakt-banner{position:relative;}
+  .step-one{
+    position:absolute;left:calc(61% + 76px);bottom:16%;  /* ca. 2 cm weiter rechts */margin:0;line-height:1;white-space:nowrap;
+    font-size:clamp(34px,5.6vw,84px);
+  }
+  .step-word{font-family:'Inter',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:0.01em;color:#6E8193;}
+  .one-word{
+    display:inline-block;position:relative;top:-0.62em;margin-left:-0.04em;
+    font-family:'Oswald','Inter',sans-serif;font-weight:700;color:var(--accent-red);
+    font-size:0.6em;letter-spacing:0.01em;
+  }
+  .one-o{position:relative;display:inline-block;}
+  .one-1{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);font-size:0.52em;color:#FFFFFF;}
+  @media(max-width:900px){.step-one{left:auto;right:5%;bottom:10%;}}
+  /* Kopf unter dem Schuh-Bild: wie BUSINESS COACHING (rote Überschrift + Einleitung, linksbündig) */
+  .kontakt-head{padding-top:38px;margin-bottom:40px;}
+  .kontakt-head .kicker{font-size:clamp(20px,1.8vw,28px);font-weight:700;letter-spacing:2px;margin-bottom:18px;}
+  .kontakt-head{max-width:1200px;margin-left:auto;margin-right:auto;}
+  .kontakt-head .subheadline{margin-top:0;max-width:none;}
+  .kontakt-grid{display:grid;grid-template-columns:1fr;gap:20px;max-width:1200px;margin:0 auto;}
+  @media(min-width:900px){.kontakt-grid{grid-template-columns:minmax(0,1fr) minmax(0,680px);}}
+  .kontakt-card{background:var(--header-bg);color:#FFFFFF;display:flex;flex-direction:column;padding:28px 20px 0;}
+  /* Karte so weit nach links, dass das LIGA-ONE-Logo bündig unter dem Logo der Kopfzeile sitzt (Innenabstand 20px + 14px) */
+  @media(min-width:900px){.kontakt-card{margin-left:-34px;}}
+  .kontakt-logo{width:174px;height:auto;margin:12px 0 32px 14px;}  /* zugeschnitten: sichtbare Kante bündig mit dem Logo der Kopfzeile */
+  /* Bild füllt die Karte nach unten bis auf Höhe der Unterkante von „Absenden“ (Abstand per JS gesetzt) */
+  .kontakt-card-img{margin:8px -20px var(--kc-bottom,0px);width:calc(100% + 40px);max-width:none;height:auto;min-height:220px;object-fit:contain;background:#FFFFFF;flex:1 1 0;}
+  /* Kontaktformular „L!GA ONE kennenlernen“ */
+  .kontakt-form{
+    background:#FFFFFF;border:1px solid #D8DEE5;border-radius:16px;box-shadow:0 2px 14px rgba(37,51,64,0.08);
+    padding:28px 20px;width:100%;max-width:680px;box-sizing:border-box;color:#253340;
+  }
+  @media(min-width:768px){.kontakt-form{padding:40px 44px;}}
+  .kf-title{margin:0;font-family:'Inter',sans-serif;font-weight:700;font-size:clamp(26px,2.6vw,40px);line-height:1.15;color:#253340;letter-spacing:-0.01em;}
+  .kf-bang{color:var(--accent-red);}
+  .kf-intro{margin:14px 0 26px;font-weight:400;font-size:clamp(17px,1.2vw,18px);line-height:1.5;color:#253340;}
+  .kf-choice{border:0;margin:0 0 24px;padding:0;display:flex;flex-direction:column;gap:12px;}
+  .kf-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+  .kf-radio{display:flex;align-items:center;gap:12px;font-weight:500;font-size:16px;color:#253340;cursor:pointer;}
+  .kf-radio input{width:20px;height:20px;margin:0;accent-color:#C00827;flex:0 0 auto;cursor:pointer;}
+  .kf-radio:has(input:checked){font-weight:700;}
+  .kf-fields{display:flex;flex-direction:column;gap:20px;}
+  .kf-field span{display:block;font-weight:500;font-size:15px;color:#253340;margin-bottom:8px;}
+  .kf-field small{font-weight:400;color:#5B6E7F;}
+  .kf-field input,.kf-field textarea{
+    width:100%;box-sizing:border-box;border:1px solid #D8DEE5;border-radius:8px;background:#FFFFFF;
+    padding:12px 14px;font:inherit;font-size:16px;color:#253340;outline:none;resize:vertical;
+    transition:border-color .15s ease,box-shadow .15s ease;
+  }
+  .kf-field textarea{min-height:120px;}
+  .kf-field input::placeholder,.kf-field textarea::placeholder{color:#8C99A6;}
+  .kf-field input:focus,.kf-field textarea:focus{border-color:#253340;box-shadow:0 0 0 3px rgba(37,51,64,0.08);}
+  .kf-field.is-invalid input,.kf-field.is-invalid textarea{border-color:#C00827;}
+  .kf-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;}
+  .kf-optin{display:flex;align-items:flex-start;gap:10px;margin:24px 0 24px;font-size:15px;line-height:1.45;color:#253340;cursor:pointer;}
+  .kf-optin input{width:18px;height:18px;margin:2px 0 0;accent-color:#C00827;flex:0 0 auto;cursor:pointer;}
+  .kf-optin a{color:#253340;text-decoration:underline;text-underline-offset:2px;}
+  .kf-optin a:hover{color:#C00827;}
+  .kf-submit{
+    display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 32px;
+    background:#C00827;color:#FFFFFF;border:0;border-radius:var(--radius-btn);
+    font:inherit;font-weight:700;font-size:16px;letter-spacing:0.06em;cursor:pointer;transition:background .18s ease,opacity .18s ease;
+  }
+  .kf-submit:hover:not(:disabled){background:var(--red-dark);}
+  .kf-submit:disabled{opacity:.45;cursor:not-allowed;}
+  @media(max-width:560px){.kf-submit{width:100%;}}
+  .kf-status{margin:18px 0 0;font-size:16px;line-height:1.5;color:#253340;}
+  .kf-status.is-error{color:#C00827;}
+  .kf-status:empty{display:none;}
+  .kontakt-form.is-sent .kf-status{font-weight:600;}
+
+  /* ===== FOOTER: Adresse | Kontakt | Rechtliches + TÜV-Siegel, linksbündig ab Kante der Kontakt-Karte ===== */
+  .site-footer{background:#45525C;padding:32px 0 30px;color:#FFFFFF;}
+  .footer-cols{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:28px 40px;text-align:left;}
+  /* links bündig mit der Kontakt-Karte (34px weiter links als der Inhaltsbereich), rechts bündig mit dem Formular */
+  @media(min-width:900px){.footer-cols{margin-left:-34px;}}
+  .footer-col,.footer-legal > div{display:flex;flex-direction:column;align-items:center;}
+  .footer-head{text-align:center;}
+  .footer-head{margin:0 0 12px;font-family:'Inter',sans-serif;font-weight:700;font-size:clamp(16px,1.2vw,18px);letter-spacing:0.04em;text-transform:uppercase;color:#FFFFFF;padding-bottom:6px;border-bottom:2px solid var(--accent-red);}
+  .footer-text{margin:0;font-size:clamp(14px,1vw,15px);line-height:1.6;color:#FFFFFF;}
+  .footer-brand{font-weight:700;}
+  .footer-bang{color:var(--accent-red);}
+  .footer-list{display:flex;flex-direction:column;align-items:flex-start;gap:10px;}
+  .footer-list li{display:flex;align-items:center;gap:10px;font-size:clamp(14px,1vw,15px);color:#FFFFFF;}
+  .footer-list svg{width:18px;height:18px;flex:0 0 auto;color:#FFFFFF;}
+  .footer-links{display:flex;flex-direction:column;align-items:flex-start;gap:8px;font-size:clamp(14px,1vw,15px);}
+  .footer-list a,.footer-links a{color:#FFFFFF;transition:color .15s ease;}
+  .footer-list a:hover,.footer-links a:hover{color:var(--accent-red);}
+  .footer-legal{flex-direction:row;align-items:flex-start;gap:28px;}
+  .footer-tuev{display:block;width:150px;height:auto;border-radius:3px;margin-top:2px;}
+  .footer-cert{margin:0;width:150px;}
+  .footer-cert figcaption{margin-top:6px;font-size:10px;line-height:1.35;color:#FFFFFF;opacity:.9;}
+
+  /* ===== KOPFZEILE (dunkles Blaugrau, Masse proportional zur Vorlage 1600×900) ===== */
+  header{background:#45525C;}
+  nav.main-nav a:hover{color:#FFFFFF;opacity:0.8;}
+  nav.main-nav a.active{color:#FFFFFF;opacity:1;}
+  nav.main-nav a.active::after,
+  nav.main-nav a[href="#start"].active::after{display:block;left:0;transform:none;width:100%;height:2px;background:#FFFFFF;border-radius:0;}
+  /* Erstgespräch = zweite Aktion: nur Rahmen, damit der rote Workshop-Knopf die Hauptaktion ist */
+  .header-cta{background:transparent;box-shadow:inset 0 0 0 1.5px #FFFFFF;}
+  .header-cta:hover{background:#FFFFFF;color:#45525C;}
+  .mobile-panel a.btn-gold{background:transparent;color:#45525C !important;box-shadow:inset 0 0 0 1.5px #45525C;}
+  .cta-arrow{width:1.25em;height:1.25em;flex:none;}
+  @media(max-width:1079px){nav.main-nav{display:none;}}  /* acht Menüpunkte: auf Tablet und Handy über das ☰-Menü */
+  @media(min-width:1080px){
+    :root{--header-h:clamp(68px,6.25vw,120px);}
+    .nav-row{height:var(--header-h);max-width:none;padding:0 8.4vw;column-gap:0;}
+    .logo-img{width:clamp(82px,7.5vw,144px);max-width:none;max-height:none;}
+    nav.main-nav{padding-left:3.05vw;gap:2.2vw;}
+    nav.main-nav a{font-size:clamp(10.4px,0.965vw,18.6px);letter-spacing:0.018em;line-height:1.2;padding:0.5em 0;}
+    .header-actions{gap:1.15vw;}
+    .header-cta{
+      height:clamp(34px,3.07vw,59px);padding:0 1.6vw;gap:0.9vw;border-radius:5px;
+      font-size:clamp(12px,1.06vw,20px);font-weight:500;letter-spacing:-0.018em;text-transform:none;
+    }
+    .header-linkedin{width:clamp(26px,2.25vw,43px);height:clamp(26px,2.25vw,43px);}
+  }
+
+  /* ===== ERSTE SEITE: Treppe links, Text in der Mitte, Foto rechts ===== */
+  .intro-hero{background:#F2F5F8;overflow:hidden;}
+  .intro-hero-img{display:block;width:100%;height:auto;max-width:none;}
+  .intro-hero-inner{position:relative;width:100%;padding-top:24px;padding-bottom:36px;}
+  .intro-services{
+    margin:0;font-weight:600;font-size:clamp(12px,3.4vw,18px);line-height:1.2;
+    letter-spacing:0.15em;text-transform:uppercase;white-space:nowrap;color:#364954;
+  }
+  .intro-dot{display:inline-block;width:0.42em;height:0.42em;border-radius:50%;background:#A50826;vertical-align:0.12em;margin:0 0.9em 0 0.75em;}
+  .intro-title{
+    margin:18px 0 0;font-family:'Nunito',sans-serif;font-weight:500;color:#252425;
+    font-size:clamp(22px,7.4vw,60px);line-height:1.36;letter-spacing:-0.02em;
+  }
+  .intro-title span{display:block;white-space:nowrap;}
+  .intro-title em{
+    font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;
+    font-size:1.27em;line-height:0.8;letter-spacing:-0.02em;color:#A50826;
+  }
+  .intro-offer{margin:26px 0 0;font-family:'Nunito',sans-serif;}
+  .intro-offer-lead{margin:0 0 7px;font-size:16px;line-height:1.3;color:#354656;}
+  .intro-cta{
+    width:100%;gap:0.9em;padding:14px 18px;border:0;border-radius:999px;background:#A50826;color:#FFFFFF;
+    font-family:'Nunito',sans-serif;font-size:clamp(14px,4vw,19px);font-weight:600;letter-spacing:0;line-height:1.25;
+  }
+  .intro-cta:hover{background:#F3F4F6;color:#A50826;box-shadow:inset 0 0 0 2px #A50826;}
+  .intro-cta svg{width:1.4em;height:1.4em;flex:none;}
+  /* Referenzen: durchgehender weisser Streifen, Logos ohne Rahmen */
+  .intro-marquee{position:relative;z-index:2;padding:6px 0;background:#FFFFFF;-webkit-mask-image:none;mask-image:none;}
+  .intro-marquee .logo-card{border:0;box-shadow:none;background:none;}
+
+  @media(min-width:901px){
+    /* Höhe = sichtbarer Bereich unter der Kopfzeile, damit der Logo-Streifen immer im Bild ist; --u verkleinert den Inhalt bei niedrigen Fenstern mit */
+    .intro-hero{--hero-h:min(50vw,max(400px,calc(100svh - var(--header-h,84px))));--u:min(1vw,calc(var(--hero-h) / 43.5));height:var(--hero-h);}
+    .intro-hero-img{position:absolute;left:0;top:-2.5vw;}
+    .intro-hero-inner{position:absolute;left:24.07vw;top:0;width:auto;max-width:none;margin:0;padding:calc(4.4 * var(--u)) 0 0;}
+    .intro-services{font-size:calc(1.07 * var(--u));color:#253745;}
+    .intro-hero-inner{isolation:isolate;}
+    .intro-hero-inner::before{  /* hellt die Treppenkante hinter der oberen Zeile weich auf */
+      content:'';position:absolute;z-index:-1;left:calc(-3.5 * var(--u));top:calc(-0.6 * var(--u));width:calc(15 * var(--u));height:calc(7.6 * var(--u));
+      background:radial-gradient(closest-side,rgba(244,236,226,0.8) 0,rgba(244,236,226,0.62) 45%,rgba(244,236,226,0) 100%);
+    }
+    .intro-title{font-size:calc(3.95 * var(--u));line-height:calc(4.85 * var(--u));margin:calc(3.9 * var(--u)) 0 0;letter-spacing:-0.024em;}
+    .intro-title em{font-size:1.17em;}  /* damit sich «g» und «h» bei engem Zeilenabstand nicht berühren */
+    .intro-offer{margin:calc(4.3 * var(--u)) 0 0;}
+    .intro-offer-lead{letter-spacing:-0.012em;font-size:calc(1.06 * var(--u));line-height:calc(1.4 * var(--u));margin:0 0 calc(0.4 * var(--u));}
+    .intro-cta{width:calc(30.3 * var(--u));height:calc(3 * var(--u));padding:0;gap:calc(0.85 * var(--u));font-size:calc(1.06 * var(--u));letter-spacing:-0.015em;white-space:nowrap;}
+    .intro-cta svg{width:calc(1.4 * var(--u));height:calc(1.4 * var(--u));}
+    .intro-marquee{position:absolute;left:0;right:0;bottom:0;padding:0;}
+    .intro-marquee .logo-track{--logo-gap:calc(1 * var(--u));--logo-h:calc(3 * var(--u));--logo-w:calc(8.7 * var(--u));padding:0;}
+    .intro-marquee .logo-card{width:calc(11.8 * var(--u));min-width:0;height:calc(5.6 * var(--u));padding:0 calc(1.4 * var(--u));}
+  }
+
+
+  /* =====================================================================
+     HANDY-ANSICHT (nur unter 768 px). Computer, Laptop und iPad bleiben unverändert.
+     ===================================================================== */
+  @media(max-width:767px){
+    html{overflow-x:clip;}
+    /* Kopfzeile: Logo links, ☰-Menü rechts, keine Menüpunkte in der Leiste */
+    nav.main-nav{display:none;}
+    .nav-row{grid-template-columns:auto 1fr auto;}
+    .menu-toggle{grid-column:3;}
+    .mobile-panel{max-height:calc(100svh - 68px);overflow-y:auto;box-shadow:0 12px 24px rgba(37,51,64,0.12);}
+    .mobile-panel a{padding:14px 0;font-size:15px;}
+    .mobile-panel a.btn-gold{color:#FFFFFF;border-bottom:0;padding:13px 26px;}
+
+    /* Seite 2: Claim kompakter, damit die Wörter nicht einzeln umbrechen */
+    .our-focus .kicker{font-size:22px;letter-spacing:3px;}
+    .focus-claim{font-size:clamp(15px,4.3vw,19px);letter-spacing:0.04em;}
+    .focus-claim-spaced{flex-wrap:nowrap;}
+    .focus-claim-spaced{gap:6px;}
+    .focus-claim.loose{font-size:clamp(17px,4.8vw,20px);}
+    .focus-sub{font-size:clamp(15px,4.2vw,18px);}
+
+    /* Werkzeug-Bild: Spruch oben in voller Breite, Laufband mit Abstand darunter */
+    .tool-quote-inner{min-height:0;padding-top:34px;padding-bottom:26px;justify-content:center;}
+    .tool-line{width:100%;font-size:clamp(17px,5.2vw,21px);line-height:1.2;}
+    .tool-quote::after{background:linear-gradient(180deg,rgba(14,22,32,0.55) 0%,rgba(14,22,32,0.25) 55%,rgba(14,22,32,0.1) 100%);}
+    /* Seite 2 → Bergbild: kleinere Lücke */
+    .our-focus{padding-bottom:28px;}
+    .logo-refs{padding-top:28px;}
+    .tool-quote .quali-marquee{padding-bottom:24px;
+      -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%);
+              mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%);}
+    .quali-card{width:132px;margin-right:12px;}
+    .quali-card img{height:60px;}
+    .quali-card span{font-size:11px;}
+
+    /* Projekte-Bild: Schrift unten rechts */
+    .projekte-quote-inner{align-items:flex-end;padding-bottom:30px;}
+
+    /* Seite 2: die drei Format-Bilder nochmals ca. ⅓ höher */
+    .wide-image-section.camera .wide-image{height:500px;}
+
+    /* Kontakt: weniger Leerraum zwischen Überschrift und Karte */
+    .kontakt-head{padding-top:30px;margin-bottom:18px;}
+    .kontakt-card{padding-bottom:0;}
+    .kontakt-card-img{flex:none;height:auto;min-height:0;aspect-ratio:1521/1158;margin-bottom:0;}
+
+    /* Fussbereich: alles linksbündig untereinander */
+    .site-footer{padding:30px 0 28px;}
+    .footer-cols{flex-direction:column;gap:26px;}
+    .footer-col,.footer-legal > div{align-items:flex-start;}
+    .footer-head{text-align:left;margin-bottom:10px;}
+    .footer-legal{gap:24px;}
+  }
+  /* Sprachwahl DE | EN */
+  .lang-switch{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:500;letter-spacing:0.04em;color:#FFFFFF;white-space:nowrap;}
+  .lang-switch a{color:#FFFFFF;opacity:.75;padding:8px 2px;transition:opacity .15s ease;}
+  .lang-switch a:hover{opacity:1;}
+  .lang-switch a[aria-current]{opacity:1;font-weight:700;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px;}
+  .lang-switch-mobile{grid-column:2;grid-row:1;justify-self:end;}
+  @media(min-width:1080px){.lang-switch-mobile{display:none;} .header-actions .lang-switch{font-size:clamp(13px,1vw,19px);}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-row">
+    <a href="#start" class="logo-link"><img class="logo-img" src="/Bilder_website/liga-one-logo-wordmark-white-eins.png" alt="LIGA ONE Consulting GmbH"></a>
+    <nav class="main-nav nav-links">
+      <a href="#start">Home</a>
+      <a href="#training">Training</a>
+      <a href="#coaching">Coaching</a>
+      <a href="#methoden">Methods</a>
+      <a href="#projekte">Projects</a>
+      <a href="#kontakt">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Choose language"><a href="/" lang="de" hreflang="de" aria-label="Deutsch">DE</a><span aria-hidden="true">|</span><a href="/en/" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a></div>
+      <a href="#kontakt" class="btn-gold header-cta" data-anfrage="allgemein">Book an Intro Call <svg class="cta-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 20 4M7 4h13v13"/></svg></a>
+      <a href="https://www.linkedin.com/in/kathrin-grajez-935718133" class="header-linkedin" target="_blank" rel="noopener" aria-label="LinkedIn profile (opens in a new tab)"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="currentColor"/><path fill="#FFFFFF" class="li-glyph" d="M11.2 14.1h2.9v9.3h-2.9zM12.65 9.6a1.68 1.68 0 1 1 0 3.36 1.68 1.68 0 0 1 0-3.36zM15.9 14.1h2.78v1.27h.04c.39-.73 1.33-1.5 2.74-1.5 2.93 0 3.47 1.93 3.47 4.44v5.09h-2.9v-4.51c0-1.08-.02-2.46-1.5-2.46-1.5 0-1.73 1.17-1.73 2.38v4.59h-2.9z"/></svg></a>
+    </div>
+    <div class="lang-switch lang-switch-mobile" role="group" aria-label="Choose language"><a href="/" lang="de" hreflang="de" aria-label="Deutsch">DE</a><span aria-hidden="true">|</span><a href="/en/" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a></div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-panel" id="mobilePanel">
+    <a href="#start">Home</a>
+    <a href="#training">Training</a>
+    <a href="#coaching">Coaching</a>
+    <a href="#methoden">Methods</a>
+    <a href="#projekte">Projects</a>
+    <a href="#kontakt">Contact</a>
+    <a href="#kontakt" class="btn-gold" data-anfrage="allgemein">Book an Intro Call</a>
+    <a href="https://www.linkedin.com/in/kathrin-grajez-935718133" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</header>
+
+<section class="intro-hero" id="start">
+  <picture>
+    <source media="(min-width:901px)" srcset="/Bilder_website/hero-treppe-bg.jpg" width="3200" height="1600">
+    <img class="intro-hero-img" src="/Bilder_website/hero-treppe-mobil.jpg" width="1200" height="817" alt="Kathrin Grajez, trainer and coach at LIGA ONE, giving a talk; on the left, a sweeping staircase with a red handrail">
+  </picture>
+  <div class="wrap intro-hero-inner">
+    <p class="intro-services">Consulting<span class="intro-dot" aria-hidden="true"></span>Training<span class="intro-dot" aria-hidden="true"></span>Coaching</p>
+    <h1 class="intro-title" lang="en">
+      <span>Leading through <em>Change.</em></span>
+      <span>Strengthening <em>Leadership.</em></span>
+      <span>Transforming <em>Sales.</em></span>
+    </h1>
+    <div class="intro-offer">
+      <p class="intro-offer-lead">A first chance to get to know us:</p>
+      <a href="#kontakt" class="btn intro-cta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5h20M4 3.5v12.5h16V3.5M12 16v2.5M7 21.5l5-3 5 3M8 12l3-3 2 1.5 3-3.5"/></svg>Book a Free In-House Workshop with a Business Actor</a>
+    </div>
+  </div>
+  <div class="logo-marquee intro-marquee" aria-label="Reference clients">
+    <div class="logo-track" id="introLogoTrack"></div>
+  </div>
+</section>
+
+<section class="wide-image-section camera" id="fokus">
+  <div class="wrap">
+    <div class="wide-image">
+      <div class="focus-overlay" aria-label="Our formats">
+        <div class="focus-card">
+          <img src="/Bilder_website/focus-in-person-flipchart.jpg" alt="Trainer writing “Leadership” on a flip chart, with participants in the foreground" style="object-position:50% 32%">
+          <div class="focus-card-text"><span class="focus-card-label">In Person</span></div>
+        </div>
+        <div class="focus-card">
+          <img src="/Bilder_website/focus-one-to-one-coaching.jpg" alt="One-to-one coaching: a man talks with a smile while a woman listens" style="object-position:55% 35%">
+          <div class="focus-card-text"><span class="focus-card-label">1:1</span></div>
+        </div>
+        <div class="focus-card">
+          <img src="/Bilder_website/focus-online-meeting.jpg" alt="Online training: video conference with six participants on a laptop" style="object-position:60% 55%">
+          <div class="focus-card-text"><span class="focus-card-label">Online</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="our-focus">
+  <div class="wrap">
+    <div class="focus-kicker-row">
+      <span class="focus-kicker-line" aria-hidden="true"></span>
+      <span class="kicker">20 Years</span>
+      <span class="focus-kicker-line" aria-hidden="true"></span>
+    </div>
+    <h2 class="focus-claim focus-claim-spaced"><span>Consulting</span><span class="focus-dot" aria-hidden="true"></span><span>Training</span><span class="focus-dot" aria-hidden="true"></span><span>Coaching</span></h2>
+    <p class="focus-sub">THAT&nbsp;WORKS.</p>
+    <h2 class="focus-claim loose">Results That Last<span class="focus-end-dot">.</span></h2>
+  </div>
+</section>
+
+<section class="our-focus our-focus-rest">
+  <div class="our-focus-spacer"></div>
+</section>
+
+<section class="logo-refs" aria-label="What are you here for?">
+  <div class="wide-image refs-mountain">
+    <img src="/Bilder_website/3_Wof%C3%BCr_Berg.jpg" alt="Hiker on a rock overlooking a mountain panorama – a symbol of perspective and growth">
+    <p class="mountain-question">What are you here for?</p>
+  </div>
+</section>
+
+<section class="section-pad training" id="training">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Business Training</span>
+      <div class="training-intro">
+        <p class="subheadline">We design tailor-made training formats that build practical know-how, change behaviour and fit your company, your culture and your specific challenges – in person, online or as a blended learning programme.</p>
+      </div>
+    </div>
+    <div class="grid-4 train-grid">
+      <div class="train-item">
+        <h3 class="train-title">LEADERSHIP</h3>
+        <div class="train-card train-card-reveal">
+          <img class="train-bg" src="/Bilder_website/iStock-1150572097.jpg" alt="">
+          <div class="train-overlay"></div>
+          <div class="train-content">
+            <p class="train-sub train-sub-head">Possible Topics</p>
+            <ul class="train-list">
+              <li>Performance Leadership – Managing Performance Effectively</li>
+              <li>First-Time Leadership</li>
+              <li>Difficult Leadership Conversations &amp; Conflict Management</li>
+              <li>Change Leadership</li>
+              <li>Coaching Leadership</li>
+              <li>Lateral &amp; Hybrid Leadership</li>
+              <li>Decision Leadership – Making Decisions under Uncertainty</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="train-item">
+        <h3 class="train-title">SALES</h3>
+        <div class="train-card train-card-reveal">
+          <img class="train-bg" src="/Bilder_website/sales-teamwork.jpg" alt="">
+          <div class="train-overlay"></div>
+          <div class="train-content">
+            <p class="train-sub train-sub-head">Possible Topics</p>
+            <ul class="train-list">
+              <li>B2B/B2C Consultant Training Programme</li>
+              <li>Solution &amp; Value Selling</li>
+              <li>Buying Centre &amp; Complex Sales</li>
+              <li>Sales Performance &amp; Pipeline Management</li>
+              <li>Negotiation Psychology &amp; Value Negotiation</li>
+              <li>Strategic Sales Conversations &amp; SPIN Selling</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="train-item">
+        <h3 class="train-title">MENTAL HEALTH</h3>
+        <div class="train-card train-card-reveal">
+          <img class="train-bg" src="/Bilder_website/iStock-1436940841.jpg" alt="">
+          <div class="train-overlay"></div>
+          <div class="train-content">
+            <p class="train-sub train-sub-head">Possible Topics</p>
+            <ul class="train-list">
+              <li>Healthy Leadership – Leading for Well-Being</li>
+              <li>Resilience &amp; Mental Strength under Pressure</li>
+              <li>Burnout Prevention &amp; Early Detection</li>
+              <li>Change Resilience – Staying Steady through Change</li>
+              <li>Psychological Safety &amp; Team Resilience</li>
+              <li>Healthy Performance – Sustaining Performance over Time</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="train-item">
+        <h3 class="train-title">AI meets BUSINESS</h3>
+        <div class="train-card train-card-reveal">
+          <img class="train-bg" src="/Bilder_website/ai-meets-business.jpg" alt="">
+          <div class="train-overlay"></div>
+          <div class="train-content">
+            <p class="train-sub train-sub-head">Understand AI.<br>Improve processes.<br>Bring people on board</p>
+            <ul class="train-list">
+              <li>AI Skills for Everyday Work</li>
+              <li>AI-Powered Sales</li>
+              <li>Prompt Engineering &amp; AI&nbsp;Productivity</li>
+              <li>AI Strategy &amp; Business Value</li>
+              <li>AI Leadership – Leading&nbsp;with&nbsp;AI</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="knot-quote" aria-label="I had a solution, but it didn’t fit my problem.">
+  <img src="/Bilder_website/baum_roter_Knoten_web.jpg" alt="Red rope tied in a heart-shaped knot around a branch">
+  <div class="wrap knot-quote-inner">
+    <p class="knot-line knot-line-1">I had a solution,</p>
+    <p class="knot-line knot-line-2">but it didn’t fit<br>my problem.</p>
+  </div>
+</section>
+
+<section class="section-pad" id="coaching">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Business Coaching</span>
+      <p class="subheadline">Coaching offers a structured space to clarify goals, recognise inner barriers and define concrete next steps.</p>
+    </div>
+
+    <div class="coach-cards">
+      <div class="coach-card">
+        <img class="coach-card-img" src="/Bilder_website/iStock-1376177420-2.jpg" alt="" loading="lazy">
+        <div class="coach-card-text">
+          <h4>Executive &amp; Leadership Coaching</h4>
+          <p>Reflect on your leadership behaviour and impact, and resolve demanding leadership situations.</p>
+        </div>
+      </div>
+      <div class="coach-card">
+        <img class="coach-card-img" src="/Bilder_website/coaching-change-chance.jpg" alt="" loading="lazy">
+        <div class="coach-card-text">
+          <h4>Change &amp; Transformation Coaching</h4>
+          <p>Navigate restructuring, change and uncertainty with confidence.</p>
+        </div>
+      </div>
+      <div class="coach-card">
+        <img class="coach-card-img" src="/Bilder_website/coaching-knoten.jpg" alt="" loading="lazy" style="object-position:50% 55%">
+        <div class="coach-card-text">
+          <h4>Conflict &amp; Communication Coaching</h4>
+          <p>Handle difficult relationships, power struggles and critical conversations professionally.</p>
+        </div>
+      </div>
+      <div class="coach-card">
+        <img class="coach-card-img" src="/Bilder_website/zwei_stuehle_wasser.jpg" alt="" loading="lazy" style="object-position:50% 38%">
+        <div class="coach-card-text">
+          <h4>Resilience &amp; Mental Performance</h4>
+          <p>Stay effective under intense pressure, regulate stress and set boundaries.</p>
+        </div>
+      </div>
+      <div class="coach-card">
+        <img class="coach-card-img" src="/Bilder_website/work_life_brille_card.jpg" alt="" loading="lazy">
+        <div class="coach-card-text">
+          <h4>Performance &amp; Self-Leadership</h4>
+          <p>Set clear priorities and reflect on your personal performance and work routines.</p>
+        </div>
+      </div>
+      <div class="coach-card">
+        <img class="coach-card-img" src="/Bilder_website/iStock-482949909_super.jpeg" alt="" loading="lazy" style="object-position:50% 55%">
+        <div class="coach-card-text">
+          <h4>Career &amp; Transition Coaching</h4>
+          <p>Career reorientation, role changes, career setbacks or your next career step.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tool-quote" aria-label="If your only tool is a hammer, everything looks like a nail.">
+  <img src="/Bilder_website/werkzeug_web.jpg" alt="Tools on a wooden table: hammer, folding rule, spirit level, square and pipe wrench">
+  <div class="wrap tool-quote-inner">
+    <p class="tool-line">If your only tool<br>is a hammer,<br>everything looks<br>like a nail.</p>
+  </div>
+  <div class="quali-marquee" aria-label="Selected qualifications">
+    <div class="quali-track" id="qualiTrack"></div>
+  </div>
+</section>
+
+<section class="section-pad" id="methoden" style="background:var(--bg-white);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Methods</span>
+      <p class="subheadline">We work with formats that combine reflection, practice and transfer.</p>
+      <p class="body-text methoden-intro">Our methods engage several senses: participants do not just listen – they experience, practise, reflect and apply what they have learned directly to real situations. This is what creates lasting behavioural change: not theory alone, but experience, repetition and practical application.</p>
+    </div>
+
+    <div class="grid-methods">
+      <div class="media-card">
+        <div class="thumb"><img src="/Bilder_website/seminarschauspieler.jpg" alt="Training situation with a business actor in conversation at a table"></div>
+        <div class="body">
+          <h3 class="h4-card">Business Actors</h3>
+          <p class="body-text">A mirror for your own behaviour: realistic training situations with professional feedback and a strong practical focus.</p>
+        </div>
+      </div>
+      <div class="media-card">
+        <div class="thumb"><img src="/Bilder_website/systembrett_praesenz_online.jpg" alt="System board with wooden figures used in person, and below it an online system board on a laptop"></div>
+        <div class="body">
+          <h3 class="h4-card">System Board <span class="card-note">In Person &amp; Online</span></h3>
+          <p class="body-text">Make complex situations visible, clarify relationships, analyse project status and develop new options for action.</p>
+        </div>
+      </div>
+      <div class="media-card">
+        <div class="thumb"><img src="/Bilder_website/in_person_teamuebung.jpg" alt="Team exercise in a seminar room: blindfolded participants solve a task with ropes together"></div>
+        <div class="body">
+          <h3 class="h4-card">Experiential Learning</h3>
+          <p class="body-text">Hands-on exercises, simulations and reflection bring key topics such as leadership, sales, communication and collaboration to life.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="projekte-quote" aria-label="Projects in Focus">
+  <img src="/Bilder_website/projekte-kamera.jpg" alt="Woman pointing an SLR camera straight at the viewer – a symbol of our focus on projects">
+  <div class="wrap projekte-quote-inner">
+    <p class="projekte-line">Projects<br>in Focus</p>
+  </div>
+</section>
+
+<section class="section-pad" id="projekte">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Selected Projects</span>
+      <p class="subheadline">We design and deliver tailor-made learning and development programmes for leaders, sales teams and organisations in transition.</p>
+      <p class="body-text projekte-intro">We combine modern learning architectures, LMS-supported blended learning and digital solutions with psychologically grounded training methods, coaching and realistic simulations with a business actor. Working closely with in-house subject-matter trainers, we bring together specialist expertise and modern training methodology.</p>
+      <p class="body-text projekte-intro">Our focus is not on one-off training sessions, but on measurable skills development, lasting behavioural change and consistent implementation in day-to-day work.</p>
+    </div>
+
+    <div class="projekt-grid">
+      <article class="projekt-card">
+        <img class="projekt-logo" src="/assets/references/vodafone.png" alt="Vodafone">
+        <ul class="projekt-tags"><li>15 Years</li><li class="is-highlight">IHK Certification</li></ul>
+        <h3>Design, Development and Delivery of B2B Field Sales Training in Telecommunications</h3>
+        <p>15 years of delivering B2B sales training in telecommunications, including development and implementation through to <strong>certification by the Düsseldorf Chamber of Industry and Commerce (IHK)</strong></p>
+      </article>
+      <article class="projekt-card">
+        <img class="projekt-logo projekt-logo-square" src="/assets/references/nissan.png" alt="Nissan">
+        <ul class="projekt-tags"><li>7 Years</li><li>DE · AT · CH</li></ul>
+        <h3>Design, Development and Delivery of the “Certified Automotive Salesperson” (GAV) Qualification</h3>
+        <p>7 years of designing and delivering the GAV qualification (German: “Geprüfter Automobilverkäufer”, certified automotive salesperson) in Germany, including an adapted programme for Austria and Switzerland</p>
+      </article>
+      <article class="projekt-card">
+        <img class="projekt-logo" src="/assets/references/athlon.png" alt="Athlon">
+        <ul class="projekt-tags"><li>2 Years</li><li>Coaching</li></ul>
+        <h3>Management Coaching &amp; Organisational Development</h3>
+        <p>Supporting the management team through a holistic development process focused on leadership effectiveness, shared alignment and lasting implementation in day-to-day business.</p>
+      </article>
+      <article class="projekt-card">
+        <img class="projekt-logo" src="/assets/references/vodafone.png" alt="Vodafone">
+        <ul class="projekt-tags"><li>LMS</li><li>Blended Learning</li></ul>
+        <p class="projekt-formel">LMS + Microlearning + Practice + Reflection + Transfer = Impact</p>
+        <h3>Design, Development and Delivery of an LMS-Based Blended Learning Qualification for B2B Sales</h3>
+        <p>A combination of digital learning modules, videos, self-study projects, reflection, knowledge tests and practical transfer formats such as business actor sessions and on-the-job training.</p>
+      </article>
+      <article class="projekt-card">
+        <img class="projekt-logo" src="/assets/references/1und1-versatel.png" alt="1&amp;1 Versatel">
+        <ul class="projekt-tags"><li>Sales Management</li><li>KPI</li></ul>
+        <h3>KPI-Based Sales Management</h3>
+        <p>Design and implementation of a tailor-made sales management tool to support structured, KPI-based sales planning and to improve execution in day-to-day sales.</p>
+      </article>
+      <article class="projekt-card projekt-col3">
+        <img class="projekt-logo" src="/assets/references/athlon.png" alt="Athlon">
+        <ul class="projekt-tags"><li>Sales Leadership</li><li>KPI</li></ul>
+        <h3>Modular Sales Leadership Programme</h3>
+        <p>Design and delivery of a modular development programme for sales team leaders. Key areas were effective people leadership, sales-focused coaching, KPI-based performance management and the targeted development of team performance.</p>
+      </article>
+      <article class="projekt-card">
+        <img class="projekt-logo" src="/assets/references/vodafone.png" alt="Vodafone">
+        <ul class="projekt-tags"><li>Train the Trainer</li><li>Blended Learning</li></ul>
+        <h3>Train the Trainer: Training Methods &amp; Blended Learning</h3>
+        <p>Practical training for in-house trainers and subject-matter experts in modern training methods and blended learning concepts. Close integration with the respective specialist training ensured that subject knowledge and teaching skills were developed hand in hand and applied in training practice for the long term.</p>
+      </article>
+      <article class="projekt-card">
+        <img class="projekt-logo" src="/assets/references/perinova-hd.png" alt="Perinova IT-Management">
+        <ul class="projekt-tags"><li>Management</li><li>Leadership</li></ul>
+        <h3>Leadership Development &amp; Customer-Focused Communication</h3>
+        <p>A holistic development programme for management, emerging leaders and software developers, focusing on:</p>
+        <ul class="projekt-points">
+          <li><strong>Management Coaching:</strong> Leadership effectiveness and organisational development</li>
+          <li><strong>Leadership Development:</strong> Training and developing emerging leaders</li>
+          <li><strong>Customer Communication:</strong> Audience-appropriate conversations, clear explanation of complex technical solutions and professional customer communication</li>
+        </ul>
+      </article>
+      <article class="projekt-card projekt-col3">
+        <img class="projekt-logo" src="/assets/references/athlon.png" alt="Athlon">
+        <ul class="projekt-tags"><li>8 Years</li><li>Training</li><li>Coaching</li></ul>
+        <h3>Modular Training Programme for Field Sales Account Managers</h3>
+        <p>Design and delivery of a modular training programme with assessment centres at the start and end to systematically measure and evaluate skills development.</p>
+        <p>The focus was on the targeted development of sales skills, professional sales conversations, customer-focused solution selling and the lasting transfer of learning into day-to-day sales practice.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+  <div class="kontakt-banner">
+    <img src="/assets/kontakt/schuhe-socken.jpg" alt="Brown leather shoes with colourful striped socks – the first step">
+    <h2 class="step-one" aria-label="Step One"><span class="step-word" aria-hidden="true">Step</span><span class="one-word" aria-hidden="true"><span class="one-o">O<span class="one-1">1</span></span>NE</span></h2>
+  </div>
+
+  <div class="wrap">
+
+    <div class="section-head kontakt-head">
+      <span class="kicker">Contact</span>
+    </div>
+
+    <div class="kontakt-grid">
+      <aside class="kontakt-card">
+        <img class="kontakt-logo" src="/assets/kontakt/liga-one-logo.png" alt="LIGA ONE Consulting GmbH">
+        <img class="kontakt-card-img" src="/Bilder_website/kontakt-schluessel.jpg" alt="Many people together forming the shape of a key – the key lies within people themselves">
+      </aside>
+
+      <form class="kontakt-form" id="kontaktForm" action="/api/kontakt" method="post" novalidate>
+        <h3 class="kf-title">Get to Know L<span class="kf-bang">!</span>GA ONE</h3>
+        <p class="kf-intro">We look forward to hearing from you!<br>Please select the type of enquiry. We will contact you within 24 hours to agree the next steps.</p>
+
+        <fieldset class="kf-choice">
+          <legend class="kf-sr">Type of enquiry</legend>
+          <label class="kf-radio"><input type="radio" name="anfrageart" value="workshop" checked> Request a free in-house workshop</label>
+          <label class="kf-radio"><input type="radio" name="anfrageart" value="allgemein"> General enquiry / intro call</label>
+        </fieldset>
+
+        <div class="kf-fields">
+          <label class="kf-field"><span>Company *</span><input type="text" name="unternehmen" autocomplete="organization" maxlength="200" required></label>
+          <label class="kf-field"><span>Contact person * <small>(first and last name)</small></span><input type="text" name="kontaktperson" autocomplete="name" maxlength="200" required></label>
+          <label class="kf-field"><span>Business email *</span><input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+          <label class="kf-field"><span>Your request / key topics *</span><textarea name="anliegen" rows="4" maxlength="5000" placeholder="Leadership, Sales, Change, Mental Health ..." required></textarea></label>
+        </div>
+
+        <!-- Spam-Schutz: unsichtbares Feld (darf leer bleiben) und Zeitstempel -->
+        <div class="kf-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <input type="hidden" name="ts" value="">
+        <input type="hidden" name="sprache" value="en">
+
+        <label class="kf-optin"><input type="checkbox" name="datenschutz" value="1" required> <span>I have read the <a href="/en/privacy.html" target="_blank" rel="noopener">privacy policy</a> on how my enquiry is processed.</span></label>
+        <button type="submit" class="kf-submit" disabled>SEND ENQUIRY →</button>
+        <p class="kf-status" id="kontaktStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap"><div class="footer-cols">
+    <div class="footer-col">
+      <h2 class="footer-head">Address</h2>
+      <p class="footer-text"><strong class="footer-brand">L<span class="footer-bang">!</span>GA ONE</strong> Consulting GmbH<br>Mostereiplatz 4<br>9322 Egnach | Switzerland</p>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-head">Contact</h2>
+      <ul class="footer-list">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M3 5.5h18v13H3z M3.4 6l8.6 7 8.6-7"/></svg><a href="mailto:info@liga-one-gmbh.ch">info@liga-one-gmbh.ch</a></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><a href="tel:+41715757911">+41 (0) 71 57 57 911</a></li>
+      </ul>
+    </div>
+    <div class="footer-col footer-legal">
+      <div>
+        <h2 class="footer-head">Legal</h2>
+        <ul class="footer-links">
+          <li><a href="/en/legal-notice.html">Legal Notice</a></li>
+          <li><a href="/en/privacy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <figure class="footer-cert">
+        <img class="footer-tuev" src="/Bilder_website/tuev-zertifikat.jpg" alt="TÜV Rheinland certified – verified qualification, valid until 11 May 2029, ID 0217466402" width="800" height="295">
+        <figcaption>Kathrin Grajez<br>E-Trainer with TÜV Rheinland certified qualification</figcaption>
+      </figure>
+    </div>
+  </div></div>
+</footer>
+
+<script>
+  const toggle = document.getElementById('menuToggle');
+  const panel = document.getElementById('mobilePanel');
+  toggle.addEventListener('click', () => panel.classList.toggle('open'));
+
+  const navLinks = document.querySelectorAll('.nav-links a, .mobile-panel a');
+  const headerEl = document.querySelector('header');
+
+  // Anzeigebereiche je Menüpunkt: Start-Element (oben bündig unter der Kopfzeile) bis Ende des Abschnitts
+  const navZones = {
+    start: ['#start', '#start'],
+    training: ['.refs-mountain', '#training'],  // beginnt beim Bergbild
+    coaching: ['.knot-quote', '#coaching'],     // beginnt beim Bild mit dem roten Knoten
+    methoden: ['.tool-quote', '#methoden'],     // beginnt beim Werkzeugkoffer
+    projekte: ['.projekte-quote', '#projekte']  // beginnt beim Kamera-Bild
+  };
+  function zoneRect(id) {
+    const [startSel, endSel] = navZones[id] || ['#' + id, '#' + id];
+    const start = document.querySelector(startSel);
+    const end = document.querySelector(endSel);
+    if (!start || !end) return null;
+    return { top: start.getBoundingClientRect().top, bottom: end.getBoundingClientRect().bottom };
+  }
+  const navIds = Array.from(new Set(Array.from(navLinks)
+    .map(a => a.getAttribute('href').slice(1))
+    .filter(id => document.getElementById(id))));
+
+  function setActive(id){
+    navLinks.forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+    });
+  }
+
+  let navLockUntil = 0;
+  navLinks.forEach(a => a.addEventListener('click', (e) => {
+    const id = a.getAttribute('href').slice(1);
+    panel.classList.remove('open');
+    let r = zoneRect(id);
+    if (!r) return;
+    e.preventDefault();
+    // Bereich oben bündig direkt unter die Kopfzeile setzen
+    const headerH = headerEl ? headerEl.offsetHeight : 0;
+    window.scrollTo({ top: Math.max(0, window.scrollY + r.top - headerH), behavior: 'smooth' });
+    setActive(id);
+    navLockUntil = Date.now() + 1200;
+  }));
+  // Sperre verlängern, solange das Smooth-Scrolling nach einem Klick noch läuft
+  window.addEventListener('scroll', () => {
+    if (Date.now() < navLockUntil) navLockUntil = Math.max(navLockUntil, Date.now() + 250);
+  }, { passive: true });
+
+  // aktiven Menüpunkt anhand einer Prüflinie knapp über der Bildschirmmitte bestimmen
+  let navTicking = false;
+  function updateActiveNav() {
+    navTicking = false;
+    if (Date.now() < navLockUntil) return;
+    const headerH = headerEl ? headerEl.offsetHeight : 0;
+    const probe = headerH + (window.innerHeight - headerH) * 0.45;
+    const hit = navIds.find(id => {
+      const r = zoneRect(id);
+      return r && r.top <= probe && r.bottom >= probe;
+    });
+    setActive(hit || '');
+  }
+  window.addEventListener('scroll', () => {
+    if (!navTicking) { navTicking = true; requestAnimationFrame(updateActiveNav); }
+  }, { passive: true });
+  window.addEventListener('resize', updateActiveNav);
+  updateActiveNav();
+
+  /* Referenzen: zentrale Logo-Liste (Dateien in assets/references/) */
+  const referenceLogos = [
+    { name: "1&1 Versatel", src: "/assets/references/1und1-versatel.png" },
+    { name: "Athlon", src: "/assets/references/athlon.png" },
+    { name: "Der Beck", src: "/assets/references/der-beck.png" },
+    { name: "Erlanger Stadtwerke", src: "/assets/references/erlanger-stadtwerke.png" },
+    { name: "KION Group", src: "/assets/references/kion-group.png" },
+    { name: "Linde Material Handling", src: "/assets/references/linde.png" },
+    { name: "ems", src: "/assets/references/ems.svg" },
+    { name: "Quehenberger Logistics", src: "/assets/references/quehenberger.svg" },
+    { name: "Nissan", src: "/assets/references/nissan.png" },
+    { name: "Porsche Bank", src: "/assets/references/porsche-bank.png" },
+    { name: "numbat", src: "/assets/references/numbat.png" },
+    { name: "Perinova IT-Management", src: "/assets/references/perinova-hd.png" },
+    { name: "Schön Klinik", src: "/assets/references/schoen-klinik.svg" },
+    { name: "VIER", src: "/assets/references/vier.png" },
+    { name: "Vodafone", src: "/assets/references/vodafone.png" }
+  ];
+  // Logo-Laufband befüllen
+  function renderLogoTrack(track, logos) {
+    if (!track) return;
+    // Liste doppelt rendern, damit der Loop bei -50% nahtlos weiterläuft
+    [...logos, ...logos].forEach((logo, i) => {
+      const card = document.createElement('div');
+      card.className = 'logo-card';
+      if (i >= logos.length) card.setAttribute('aria-hidden', 'true');
+      const img = document.createElement('img');
+      img.src = logo.src;
+      img.alt = i >= logos.length ? '' : logo.name;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      // optisch angleichen: breite Logos niedriger, kompakte Logos voll hoch
+      img.addEventListener('load', () => {
+        const ratio = img.naturalWidth / img.naturalHeight || 1;
+        const f = Math.max(0.55, Math.min(1, Math.sqrt(1.8 / ratio)));
+        img.style.height = `calc(var(--logo-h) * ${f.toFixed(3)})`;
+      });
+      card.appendChild(img);
+      track.appendChild(card);
+    });
+  }
+  renderLogoTrack(document.getElementById('introLogoTrack'), referenceLogos);
+  /* Qualifizierungen (aus liga-one-gmbh.ch übernommen, Dateien in assets/qualifikationen/) */
+  const qualifikationen = [
+    ['tuev-e-trainer.jpg', 'E-Trainer, TÜV Rheinland'],
+    ['01-43443844.jpg', 'Systemic Coach & Organisational Development'],
+    ['se-somatic-experiencing.png', 'Somatic Experiencing (SE)® Training'],
+    ['02.jpg', 'Certified Resilience Trainer'],
+    ['03.jpg', 'Systemic Business Training'],
+    ['15.jpg', 'Agile Learning Facilitator Training'],
+    ['04.jpg', 'Business & Family Mediator'],
+    ['01-43443844.jpg', 'Hypnosystemic Coach'],
+    ['05.jpg', 'Hypnotherapist / Hypnosis Coach'],
+    ['06-0b845045.jpg', 'National Guild of Hypnotists'],
+    ['07.jpg', 'Trainer & Coach for Methodical Work with Business Actors'],
+    ['03.jpg', 'Workplace Bullying Counselling'],
+    ['08.jpg', 'Certified wingwave Coach'],
+    ['09.jpg', 'Certified Virtual Reality Trainer'],
+    ['03.jpg', 'Systemic Structural Constellations'],
+    ['10b.jpg', 'Certified Trainer'],
+    ['11.jpg', 'Certified Trainer'],
+    ['12.jpg', 'Certified wingwave Online Coach'],
+    ['emdr-siegel.jpg', 'Pragmatic Trauma Therapist (VDH/DGMT/DEMDRG)'],
+    ['13.jpg', 'Psychological Counsellor'],
+    ['14.jpg', 'Certified NLP Master'],
+    ['emdr-siegel.jpg', 'EMDR Coach (VDH/DGMT/DEMDRG)']
+  ];
+  const qualiTrack = document.getElementById('qualiTrack');
+  if (qualiTrack) {
+    [0, 1].forEach(round => qualifikationen.forEach(([file, label]) => {
+      const card = document.createElement('div');
+      card.className = 'quali-card';
+      if (round) card.setAttribute('aria-hidden', 'true');
+      const img = document.createElement('img');
+      img.src = '/assets/qualifikationen/' + file;
+      img.alt = round ? '' : label;
+      img.loading = 'lazy';
+      const span = document.createElement('span');
+      span.textContent = label;
+      card.append(img, span);
+      qualiTrack.appendChild(card);
+    }));
+  }
+  // Kontaktformular: Versand per POST an die Vercel-Funktion /api/kontakt (serverseitige Prüfung + Mailversand), kein Mailprogramm
+  const kontaktForm = document.getElementById('kontaktForm');
+  if (kontaktForm) {
+    const status = document.getElementById('kontaktStatus');
+    const submitBtn = kontaktForm.querySelector('.kf-submit');
+    const required = Array.from(kontaktForm.querySelectorAll('[required]'));
+    const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    const isValid = el => el.type === 'checkbox' ? el.checked
+      : el.type === 'email' ? emailRe.test(el.value.trim())
+      : el.value.trim() !== '';
+    const updateSubmit = () => { submitBtn.disabled = !required.every(isValid); };
+    kontaktForm.elements.ts.value = Date.now();
+    required.forEach(el => {
+      el.addEventListener('input', updateSubmit);
+      el.addEventListener('change', updateSubmit);
+      el.addEventListener('blur', () => {
+        const box = el.closest('.kf-field');
+        if (box) box.classList.toggle('is-invalid', el.value !== '' && !isValid(el));
+      });
+    });
+    updateSubmit();
+
+    kontaktForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!required.every(isValid)) { updateSubmit(); return; }
+      submitBtn.disabled = true;
+      status.classList.remove('is-error');
+      status.textContent = 'Sending your enquiry …';
+      try {
+        const daten = Object.fromEntries(new FormData(kontaktForm));
+        const res = await fetch('/api/kontakt', {
+          method: 'POST', body: JSON.stringify(daten),
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.ok) throw new Error(data.error || 'send');
+        kontaktForm.reset();
+        kontaktForm.elements.ts.value = Date.now();
+        kontaktForm.classList.add('is-sent');
+        status.textContent = 'Thank you for your enquiry. We will contact you within 24 hours to agree the next steps.';
+      } catch (err) {
+        status.classList.add('is-error');
+        status.textContent = (err && err.message && err.message !== 'send' && err.message !== 'Failed to fetch')
+          ? err.message
+          : 'Unfortunately, your enquiry could not be sent. Please try again in a moment or email us at info@liga-one-gmbh.ch. Your entries have been kept.';
+      } finally {
+        updateSubmit();
+      }
+    });
+
+    // Buttons (Kopfzeile/Handy-Menü: Erstgespräch, Startseite: Inhouse-Workshop): Anliegen vorauswählen und direkt zum Formular
+    document.querySelectorAll('.header-cta, .mobile-panel .btn-gold, .intro-cta').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        kontaktForm.querySelector(`input[name="anfrageart"][value="${btn.dataset.anfrage || 'workshop'}"]`).checked = true;
+        if (typeof panel !== 'undefined' && panel) panel.classList.remove('open');
+        const headerH = headerEl ? headerEl.offsetHeight : 0;
+        window.scrollTo({ top: window.scrollY + kontaktForm.getBoundingClientRect().top - headerH - 24, behavior: 'smooth' });
+      });
+    });
+  }
+  // Business-Training-Karten: erst nur Bilder, dann einmal nacheinander (links → rechts) Text ein- und wieder ausblenden
+  const trainGrid = document.querySelector('.train-grid');
+  if (trainGrid) {
+    const cards = Array.from(trainGrid.querySelectorAll('.train-card-reveal'));
+    const SHOW = 2600;   // so lange bleibt der Text pro Karte sichtbar
+    const STEP = 2900;   // Abstand bis zur nächsten Karte
+    const gridObserver = new IntersectionObserver((entries) => {
+      if (!entries.some(e => e.isIntersecting)) return;
+      gridObserver.disconnect();
+      cards.forEach((card, i) => {
+        setTimeout(() => card.classList.add('is-showing'), 1200 + i * STEP);
+        setTimeout(() => card.classList.remove('is-showing'), 1200 + i * STEP + SHOW);
+      });
+      setTimeout(() => trainGrid.classList.add('is-done'), 1200 + cards.length * STEP);
+    }, { threshold: 0.4 });
+    gridObserver.observe(trainGrid);
+  }
+  // Kontaktkarte: Bildunterkante bündig mit der Unterkante des „Absenden“-Buttons
+  const kontaktCard = document.querySelector('.kontakt-card');
+  const kontaktSubmit = document.querySelector('.kf-submit');
+  function alignKontaktImage() {
+    if (!kontaktCard || !kontaktSubmit) return;
+    if (window.innerWidth < 900) { kontaktCard.style.removeProperty('--kc-bottom'); return; }
+    const gap = kontaktCard.getBoundingClientRect().bottom - kontaktSubmit.getBoundingClientRect().bottom;
+    kontaktCard.style.setProperty('--kc-bottom', Math.max(0, Math.round(gap)) + 'px');
+  }
+  window.addEventListener('load', alignKontaktImage);
+  window.addEventListener('resize', alignKontaktImage);
+</script>
+
+</body>
+</html>

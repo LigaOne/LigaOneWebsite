@@ -18,6 +18,22 @@ const ARTEN = {
 };
 const FEHLER_VERSAND = 'Ihre Anfrage konnte leider nicht gesendet werden. Bitte versuchen Sie es in einem Moment erneut oder schreiben Sie uns an info@liga-one-gmbh.ch. Ihre Eingaben bleiben erhalten.';
 
+// Englische Fassung der Meldungen (Formular auf /en/ sendet sprache = "en")
+const EN = {
+  'Ungültige Anfrage.': 'Invalid request.',
+  'Bitte prüfen Sie Ihre Eingaben.': 'Please check your entries.',
+  'Bitte prüfen Sie Ihre Eingaben und senden Sie das Formular erneut.': 'Please check your entries and submit the form again.',
+  'Es wurden bereits mehrere Anfragen gesendet. Bitte versuchen Sie es später erneut oder schreiben Sie uns an info@liga-one-gmbh.ch.': 'Several enquiries have already been sent. Please try again later or email us at info@liga-one-gmbh.ch.',
+  [FEHLER_VERSAND]: 'Unfortunately, your enquiry could not be sent. Please try again in a moment or email us at info@liga-one-gmbh.ch. Your entries have been kept.',
+  'Bitte prüfen Sie folgende Angaben: ': 'Please check the following details: ',
+  'Anliegen': 'Your enquiry',
+  'Unternehmen': 'Company',
+  'Kontaktperson': 'Contact person',
+  'Geschäftliche E-Mail': 'Business email',
+  'Ihr Anliegen / Ihre Fokusthemen': 'Your request / key topics',
+  'Datenschutzhinweise': 'Privacy policy',
+};
+
 const anfragenProIp = new Map();
 
 function antwort(res, code, daten) {
@@ -52,6 +68,8 @@ module.exports = async function handler(req, res) {
     try { body = JSON.parse(body); } catch { body = {}; }
   }
   body = body || {};
+  const englisch = body.sprache === 'en';
+  const t = satz => (englisch && EN[satz]) || satz;
 
   // ---------- Spam-Schutz ----------
   // 1) Honeypot: unsichtbares Feld muss leer sein. Bots erhalten scheinbar Erfolg.
@@ -60,7 +78,7 @@ module.exports = async function handler(req, res) {
   // 2) Mindestzeit zwischen Laden und Absenden
   const ts = Number(body.ts) || 0;
   if (ts <= 0 || Date.now() - ts < MIN_MS) {
-    return antwort(res, 400, { ok: false, error: 'Bitte prüfen Sie Ihre Eingaben und senden Sie das Formular erneut.' });
+    return antwort(res, 400, { ok: false, error: t('Bitte prüfen Sie Ihre Eingaben und senden Sie das Formular erneut.') });
   }
 
   // 3) Begrenzung pro IP-Adresse
@@ -68,7 +86,7 @@ module.exports = async function handler(req, res) {
   const jetzt = Date.now();
   const liste = (anfragenProIp.get(ip) || []).filter(t => t > jetzt - 3600 * 1000);
   if (liste.length >= MAX_PRO_STUNDE) {
-    return antwort(res, 429, { ok: false, error: 'Es wurden bereits mehrere Anfragen gesendet. Bitte versuchen Sie es später erneut oder schreiben Sie uns an info@liga-one-gmbh.ch.' });
+    return antwort(res, 429, { ok: false, error: t('Es wurden bereits mehrere Anfragen gesendet. Bitte versuchen Sie es später erneut oder schreiben Sie uns an info@liga-one-gmbh.ch.') });
   }
 
   // ---------- Serverseitige Prüfung ----------
@@ -87,17 +105,17 @@ module.exports = async function handler(req, res) {
   if (!anliegen) fehler.push('Ihr Anliegen / Ihre Fokusthemen');
   if (!datenschutz) fehler.push('Datenschutzhinweise');
   if (fehler.length) {
-    return antwort(res, 422, { ok: false, error: 'Bitte prüfen Sie folgende Angaben: ' + fehler.join(', ') + '.' });
+    return antwort(res, 422, { ok: false, error: t('Bitte prüfen Sie folgende Angaben: ') + fehler.map(t).join(', ') + '.' });
   }
   if ([unternehmen, kontaktperson, email].some(w => /[\r\n]/.test(w))) {
-    return antwort(res, 400, { ok: false, error: 'Bitte prüfen Sie Ihre Eingaben.' });
+    return antwort(res, 400, { ok: false, error: t('Bitte prüfen Sie Ihre Eingaben.') });
   }
 
   // ---------- E-Mail an LIGA ONE ----------
   const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, MAIL_FROM, MAIL_TO } = process.env;
   if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS) {
     console.error('Kontaktformular: SMTP-Einstellungen fehlen in den Environment Variables.');
-    return antwort(res, 500, { ok: false, error: FEHLER_VERSAND });
+    return antwort(res, 500, { ok: false, error: t(FEHLER_VERSAND) });
   }
 
   const port = Number(SMTP_PORT) || 465;
@@ -114,6 +132,7 @@ module.exports = async function handler(req, res) {
     'Neue Anfrage über die Website (Kontaktformular „L!GA ONE kennenlernen“)',
     '',
     'Anliegen:        ' + ARTEN[art],
+    'Sprache:         ' + (englisch ? 'Englisch' : 'Deutsch'),
     'Unternehmen:     ' + unternehmen,
     'Kontaktperson:   ' + kontaktperson,
     'E-Mail:          ' + email,
@@ -136,7 +155,7 @@ module.exports = async function handler(req, res) {
     });
   } catch (err) {
     console.error('Kontaktformular: Versand fehlgeschlagen –', err && err.message);
-    return antwort(res, 502, { ok: false, error: FEHLER_VERSAND });
+    return antwort(res, 502, { ok: false, error: t(FEHLER_VERSAND) });
   }
 
   liste.push(jetzt);

@@ -18,6 +18,10 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="LIGA ONE: Leading through Change. Strengthening Leadership. Transforming Sales.">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.liga-one.com/">
+<link rel="alternate" hreflang="de" href="https://www.liga-one.com/">
+<link rel="alternate" hreflang="en" href="https://www.liga-one.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.liga-one.com/">
 <link rel="icon" href="Bilder_website/liga-one-logo-full.png">
 <link href="assets/fonts/fonts.css" rel="stylesheet">
 <style>
@@ -835,6 +839,13 @@
     .footer-head{text-align:left;margin-bottom:10px;}
     .footer-legal{gap:24px;}
   }
+  /* Sprachwahl DE | EN */
+  .lang-switch{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:500;letter-spacing:0.04em;color:#FFFFFF;white-space:nowrap;}
+  .lang-switch a{color:#FFFFFF;opacity:.75;padding:8px 2px;transition:opacity .15s ease;}
+  .lang-switch a:hover{opacity:1;}
+  .lang-switch a[aria-current]{opacity:1;font-weight:700;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px;}
+  .lang-switch-mobile{grid-column:2;grid-row:1;justify-self:end;}
+  @media(min-width:1080px){.lang-switch-mobile{display:none;} .header-actions .lang-switch{font-size:clamp(13px,1vw,19px);}}
 </style>
 </head>
 <body>
@@ -851,9 +862,11 @@
       <a href="#kontakt">Kontakt</a>
     </nav>
     <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Sprache wählen"><a href="/" lang="de" hreflang="de" aria-label="Deutsch" aria-current="true">DE</a><span aria-hidden="true">|</span><a href="/en/" lang="en" hreflang="en" aria-label="English">EN</a></div>
       <a href="#kontakt" class="btn-gold header-cta" data-anfrage="allgemein">Erstgespräch buchen <svg class="cta-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 20 4M7 4h13v13"/></svg></a>
       <a href="https://www.linkedin.com/in/kathrin-grajez-935718133" class="header-linkedin" target="_blank" rel="noopener" aria-label="LinkedIn-Profil (öffnet in neuem Tab)"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="currentColor"/><path fill="#FFFFFF" class="li-glyph" d="M11.2 14.1h2.9v9.3h-2.9zM12.65 9.6a1.68 1.68 0 1 1 0 3.36 1.68 1.68 0 0 1 0-3.36zM15.9 14.1h2.78v1.27h.04c.39-.73 1.33-1.5 2.74-1.5 2.93 0 3.47 1.93 3.47 4.44v5.09h-2.9v-4.51c0-1.08-.02-2.46-1.5-2.46-1.5 0-1.73 1.17-1.73 2.38v4.59h-2.9z"/></svg></a>
     </div>
+    <div class="lang-switch lang-switch-mobile" role="group" aria-label="Sprache wählen"><a href="/" lang="de" hreflang="de" aria-label="Deutsch" aria-current="true">DE</a><span aria-hidden="true">|</span><a href="/en/" lang="en" hreflang="en" aria-label="English">EN</a></div>
     <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
   </div>
   <div class="mobile-panel" id="mobilePanel">
@@ -1246,6 +1259,7 @@
         <!-- Spam-Schutz: unsichtbares Feld (darf leer bleiben) und Zeitstempel -->
         <div class="kf-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
         <input type="hidden" name="ts" value="">
+        <input type="hidden" name="sprache" value="de">
 
         <label class="kf-optin"><input type="checkbox" name="datenschutz" value="1" required> <span>Ich habe die <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzhinweise</a> zur Verarbeitung meiner Anfrage gelesen.</span></label>
         <button type="submit" class="kf-submit" disabled>ANFRAGE SENDEN →</button>
